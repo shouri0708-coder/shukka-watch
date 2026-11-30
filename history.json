@@ -8336,5 +8336,71 @@
   "to": "limited",
   "reason": "１．需要増",
   "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261130",
+  "type": "resolved",
+  "yj": "1179050M4073",
+  "name": "アトモキセチンカプセル４０ｍｇ「ＶＴＲＳ」",
+  "maker": "ヴィアトリス・ヘルスケア",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261130",
+  "type": "resolved",
+  "yj": "6241010F1080",
+  "name": "トスフロキサシントシル酸塩錠７５ｍｇ「サワイ」",
+  "maker": "沢井製薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261130",
+  "type": "new",
+  "yj": "1190015F1038",
+  "name": "ナルフラフィン塩酸塩ＯＤ錠２．５μｇ「サワイ」",
+  "maker": "沢井製薬",
+  "from": "normal",
+  "to": "limited",
+  "reason": "４．品質トラブル（製造委託を含む）",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261130",
+  "type": "resolved",
+  "yj": "1179041F1378",
+  "name": "パロキセチン錠１０ｍｇ「ＶＴＲＳ」",
+  "maker": "ヴィアトリス・ヘルスケア",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261130",
+  "type": "resolved",
+  "yj": "2129009F2069",
+  "name": "フレカイニド酢酸塩錠１００ｍｇ「ＶＴＲＳ」",
+  "maker": "ヴィアトリス・ヘルスケア",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261130",
+  "type": "resolved",
+  "yj": "3311401A1089",
+  "name": "生理食塩液「フソー」",
+  "maker": "扶桑薬品工業",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
  }
 ]
