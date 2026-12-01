@@ -8009,9 +8009,9 @@
 },
 "https://med.skk-net.com/significant/index.html": {
 "maker": "三和化学研究所",
-"title": "供給状況に関するお知らせ 供給状況に関するお知らせ ● 医薬品出荷状況一覧 （ 現在） 供給関連情報一覧 ● 沈降炭酸カルシウム錠500mg「三和」 PTP500錠包装の出荷再開に関するお知らせ （ ） ● ラグノスNF",
+"title": "供給状況に関するお知らせ 供給状況に関するお知らせ ● 医薬品出荷状況一覧 （ 現在） 供給関連情報一覧 ● ラグノスNF経口ゼリー分包12g 供給状況に関するお知らせ （ 更新） ● 沈降炭酸カルシウム錠500mg「三和",
 "url": "https://med.skk-net.com/significant/index.html",
-"date": "20261126",
+"date": "20261201",
 "src": "https://med.skk-net.com/significant/083786.html",
 "first_seen": "20260903"
 },
@@ -27710,5 +27710,77 @@
 "date": "20261130",
 "src": "https://www.maruishi-pharm.co.jp/medical/newsrelease?news-type=distribution&news-year=2026",
 "first_seen": "20261130"
+},
+"https://med.sawai.co.jp/file/pr27_1016_3.pdf": {
+"maker": "沢井製薬",
+"title": "オメプラゾール錠20「SW」出荷再開のご案内",
+"url": "https://med.sawai.co.jp/file/pr27_1016_3.pdf",
+"date": "20261201",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261201"
+},
+"https://med.sawai.co.jp/file/pr27_1068_3.pdf": {
+"maker": "沢井製薬",
+"title": "ダルテパリンNa静注5000単位/5mL「サワイ」出荷再開のご案内",
+"url": "https://med.sawai.co.jp/file/pr27_1068_3.pdf",
+"date": "20261201",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261201"
+},
+"https://med.sawai.co.jp/file/pr27_4716_2.pdf": {
+"maker": "沢井製薬",
+"title": "ファモチジン静注液10mg/20mg「サワイ」限定出荷による出荷再開のご案内",
+"url": "https://med.sawai.co.jp/file/pr27_4716_2.pdf",
+"date": "20261201",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261201"
+},
+"https://med.sawai.co.jp/file/pr115_4684_1.pdf": {
+"maker": "沢井製薬",
+"title": "製品の供給状況一覧を更新しました。",
+"url": "https://med.sawai.co.jp/file/pr115_4684_1.pdf",
+"date": "20261201",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261201"
+},
+"https://www.maruishi-pharm.co.jp/medical/media/syukkajokyo_20261201.pdf": {
+"maker": "丸石製薬",
+"title": "出荷状況一覧表（12月1日現在）",
+"url": "https://www.maruishi-pharm.co.jp/medical/media/syukkajokyo_20261201.pdf",
+"date": "20261201",
+"src": "https://www.maruishi-pharm.co.jp/medical/newsrelease?news-type=distribution&news-year=2026",
+"first_seen": "20261201"
+},
+"https://www.iwakiseiyaku.co.jp/dcms_media/other/gmoosirase20261201.pdf": {
+"maker": "岩城製薬",
+"title": "ゲンタマイシン硫酸塩軟膏0.1%｢イワキ｣自主回収（クラスⅡ）に関するお詫びとお知らせ",
+"url": "https://www.iwakiseiyaku.co.jp/dcms_media/other/gmoosirase20261201.pdf",
+"date": "20261201",
+"src": "https://www.iwakiseiyaku.co.jp/documents_for_medical.html",
+"first_seen": "20261201"
+},
+"https://med.skk-net.com/significant/item/distribution-list-2612.pdf": {
+"maker": "三和化学研究所",
+"title": "医薬品出荷状況一覧",
+"url": "https://med.skk-net.com/significant/item/distribution-list-2612.pdf",
+"date": "20261201",
+"src": "https://med.skk-net.com/significant/083786.html",
+"first_seen": "20261201"
+},
+"https://med.skk-net.com/significant/item/LAGNF2612i.pdf": {
+"maker": "三和化学研究所",
+"title": "ラグノスNF経口ゼリー分包12g 供給状況に関するお知らせ",
+"url": "https://med.skk-net.com/significant/item/LAGNF2612i.pdf",
+"date": "20261201",
+"src": "https://med.skk-net.com/significant/083786.html",
+"first_seen": "20261201"
+},
+"https://med.nipro.co.jp/sfsites/c/sfc/servlet.shepherd/version/download/068Q800001YNBukIAH": {
+"maker": "ニプロ",
+"title": "セスデンカプセル30mg 供給に関するお詫び",
+"url": "https://med.nipro.co.jp/sfsites/c/sfc/servlet.shepherd/version/download/068Q800001YNBukIAH",
+"date": "20261201",
+"src": "https://med.nipro.co.jp/ph_news",
+"first_seen": "20261201"
 }
 }

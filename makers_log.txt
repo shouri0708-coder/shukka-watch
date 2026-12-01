@@ -1,4 +1,4 @@
-沢井製薬: 6件
+沢井製薬: 9件
   東和 Excel 274KB (2026年11月19日更新)
 東和薬品: 1631件（更新履歴シート）
 日医工: 8件
@@ -9,12 +9,12 @@ EAファーマ: 6件
 興和: 8件
 丸石製薬: 10件
 辰巳化学: 291件
-岩城製薬: 224件
+岩城製薬: 225件
 東洋製薬化成: 46件
 皇漢堂製薬: 8件
 全星薬品工業: 28件
 三和化学研究所: 52件
-日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x7c28bebff320>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
+日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x751ac07438f0>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
 参天製薬: 50件
   gate click: はい
 キョーリンリメディオ: 2件
@@ -25,10 +25,8 @@ EAファーマ: 6件
   gate click: はい
 武田テバ(T'sファーマ): 20件
   gate click: 医療従事者向け情報
-  gate click: 医療従事者向け情報
-  gate click: 医療従事者向け情報
-サンド: 297件
+サンド: 0件
   gate click: 医療関係者です
 大正製薬: 47件
 持田製薬: 108件
-新規 1件 / 出力 500件
+新規 9件 / 出力 509件
