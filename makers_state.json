@@ -27782,5 +27782,21 @@
 "date": "20261201",
 "src": "https://med.nipro.co.jp/ph_news",
 "first_seen": "20261201"
+},
+"https://med.sawai.co.jp/file/pr115_4611_1.pdf": {
+"maker": "沢井製薬",
+"title": "製品の供給状況一覧を更新しました。",
+"url": "https://med.sawai.co.jp/file/pr115_4611_1.pdf",
+"date": "20261202",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261202"
+},
+"https://www.eapharma.co.jp/hubfs/medical/news/2026/MVC-info_3.pdf": {
+"maker": "EAファーマ",
+"title": "「モビコール ® 配合内用剤LD・HD」の供給に関するお知らせ（第三版）",
+"url": "https://www.eapharma.co.jp/hubfs/medical/news/2026/MVC-info_3.pdf",
+"date": "20261202",
+"src": "https://www.eapharma.co.jp/medical/news",
+"first_seen": "20261202"
 }
 }

@@ -8402,5 +8402,38 @@
   "to": "normal",
   "reason": "７．－",
   "outlook": "エ. －"
+ },
+ {
+  "date": "20261201",
+  "type": "new",
+  "yj": "6290005F1130",
+  "name": "テルビナフィン錠１２５ｍｇ「サンド」",
+  "maker": "サンド",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261201",
+  "type": "resolved",
+  "yj": "6290005F1342",
+  "name": "テルビナフィン錠１２５ｍｇ「タカタ」",
+  "maker": "高田製薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261201",
+  "type": "resolved",
+  "yj": "1214701R1050",
+  "name": "キシロカインポンプスプレー８％",
+  "maker": "サンドファーマ",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
  }
 ]
