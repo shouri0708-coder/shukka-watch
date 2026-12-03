@@ -75,7 +75,7 @@
 "maker": "日医工",
 "title": "供給状況に関するお知らせを の情報に更新しました。",
 "url": "https://www.nichiiko.co.jp/medicine/significant/excel_index.php",
-"date": "20261126",
+"date": "20261203",
 "src": "https://www.nichiiko.co.jp/medicine/whatsnew/index.php",
 "first_seen": "20260930"
 },
@@ -27798,5 +27798,61 @@
 "date": "20261202",
 "src": "https://www.eapharma.co.jp/medical/news",
 "first_seen": "20261202"
+},
+"https://med.sawai.co.jp/file/pr115_258_1.pdf": {
+"maker": "沢井製薬",
+"title": "製品の供給状況一覧を更新しました。",
+"url": "https://med.sawai.co.jp/file/pr115_258_1.pdf",
+"date": "20261202",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261202"
+},
+"https://med.sawai.co.jp/file/pr27_4715_2.pdf": {
+"maker": "沢井製薬",
+"title": "ファモチジン静注液10mg/20mg「サワイ」限定出荷による出荷再開のご案内",
+"url": "https://med.sawai.co.jp/file/pr27_4715_2.pdf",
+"date": "20261201",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261201"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-アナストロゾール錠1mg「トーワ」": {
+"maker": "東和薬品",
+"title": "アナストロゾール錠1mg「トーワ」 限定出荷追加",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-アナストロゾール錠1mg「トーワ」",
+"date": "20261203",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261203"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-ビカルタミド錠80mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ビカルタミド錠80mg「トーワ」 限定出荷追加",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-ビカルタミド錠80mg「トーワ」",
+"date": "20261203",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261203"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-テルビナフィン錠125mg「トーワ」": {
+"maker": "東和薬品",
+"title": "テルビナフィン錠125mg「トーワ」 限定出荷追加",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-テルビナフィン錠125mg「トーワ」",
+"date": "20261203",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261203"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-ミドドリン塩酸塩錠2mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ミドドリン塩酸塩錠2mg「トーワ」 限定出荷追加",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261203-ミドドリン塩酸塩錠2mg「トーワ」",
+"date": "20261203",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261203"
+},
+"https://www.iwakiseiyaku.co.jp/dcms_media/other/bzoosirase20261203.pdf": {
+"maker": "岩城製薬",
+"title": "ベンダザック軟膏3%｢イワキ｣ 500ｇ 出荷停止のお詫びとお知らせ",
+"url": "https://www.iwakiseiyaku.co.jp/dcms_media/other/bzoosirase20261203.pdf",
+"date": "20261203",
+"src": "https://www.iwakiseiyaku.co.jp/documents_for_medical.html",
+"first_seen": "20261203"
 }
 }
