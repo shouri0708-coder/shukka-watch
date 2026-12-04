@@ -1,5 +1,5 @@
 {
- "asof": "20261202",
+ "asof": "20261203",
  "items": {
   "4419002B1033": {
    "yj": "4419002B1033",
@@ -3266,7 +3266,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｇ",
    "upd": "20261202",
    "since": "20261202"
@@ -9701,7 +9701,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -11978,10 +11978,10 @@
    "generic": "アルプラゾラム",
    "ship": "stop",
    "ship_raw": "⑤供給停止",
-   "vol": "C．出荷停止",
-   "reason": "４．品質トラブル（製造委託を含む）",
-   "outlook": "イ. なし",
-   "new": false,
+   "vol": "D．薬価削除予定",
+   "reason": "６．薬価削除",
+   "outlook": "エ. － 2025年10月在庫消尽済み",
+   "new": true,
    "spec": "０．４ｍｇ１錠",
    "upd": "20251008",
    "since": "20251008"
@@ -11993,10 +11993,10 @@
    "generic": "アルプラゾラム",
    "ship": "stop",
    "ship_raw": "⑤供給停止",
-   "vol": "C．出荷停止",
-   "reason": "４．品質トラブル（製造委託を含む）",
-   "outlook": "イ. なし",
-   "new": false,
+   "vol": "D．薬価削除予定",
+   "reason": "６．薬価削除",
+   "outlook": "エ. － 2025年10月在庫消尽済み",
+   "new": true,
    "spec": "０．８ｍｇ１錠",
    "upd": "20251008",
    "since": "20251008"
@@ -21926,7 +21926,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. － 在庫消尽",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -32411,7 +32411,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｇ",
    "upd": "20261202",
    "since": "20261202"
@@ -34511,7 +34511,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -36641,7 +36641,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -36656,7 +36656,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -38981,7 +38981,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "鉄５０ｍｇ１錠",
    "upd": "20261202",
    "since": ""
@@ -42953,10 +42953,10 @@
    "generic": "クロルジアゼポキシド",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "D．薬価削除予定",
    "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "outlook": "エ. － 2027年11月在庫消尽見込み",
+   "new": true,
    "spec": "１％１ｇ",
    "upd": "",
    "since": ""
@@ -42968,10 +42968,10 @@
    "generic": "クロルジアゼポキシド",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "D．薬価削除予定",
    "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "outlook": "エ. － 2027年10月在庫消尽見込み",
+   "new": true,
    "spec": "１０％１ｇ",
    "upd": "",
    "since": ""
@@ -67751,7 +67751,7 @@
    "vol": "A．出荷量通常",
    "reason": "１．需要増",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "０．２ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -69581,7 +69581,7 @@
    "vol": "A．出荷量通常",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１カプセル",
    "upd": "20261202",
    "since": "20261202"
@@ -69761,7 +69761,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｇ",
    "upd": "20261202",
    "since": "20261202"
@@ -74336,7 +74336,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８０ｍｇ１錠",
    "upd": "20261202",
    "since": ""
@@ -92246,7 +92246,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261202",
    "since": "20261202"
@@ -107501,7 +107501,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -112402,13 +112402,13 @@
    "maker": "日本ジェネリック",
    "generic": "ボリコナゾール",
    "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
+   "ship_raw": "③限定出荷（他社品の影響）",
    "vol": "A．出荷量通常",
-   "reason": "８．その他の理由",
+   "reason": "１．需要増",
    "outlook": "イ. なし",
-   "new": false,
+   "new": true,
    "spec": "５０ｍｇ１錠",
-   "upd": "20261021",
+   "upd": "20261203",
    "since": "20260819"
   },
   "6179001F2046": {
@@ -113291,7 +113291,7 @@
    "vol": "C．出荷停止",
    "reason": "５．行政処分（製造委託を含む）",
    "outlook": "ア. あり 2027年6月頃",
-   "new": true,
+   "new": false,
    "spec": "１３．７０４６ｇ１包",
    "upd": "20261202",
    "since": "20260929"
@@ -113438,10 +113438,10 @@
    "generic": "マニジピン塩酸塩",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "D．薬価削除予定",
    "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "outlook": "エ. － 2027年9月在庫消尽見込み",
+   "new": true,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -119501,7 +119501,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５ｍｇ１錠",
    "upd": "20261202",
    "since": ""
@@ -121241,7 +121241,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. － 2027年12月販売中止",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -122846,7 +122846,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｇ",
    "upd": "20261202",
    "since": "20261202"
@@ -124181,7 +124181,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "20261202",
    "since": ""
@@ -126233,10 +126233,10 @@
    "generic": "ランソプラゾール",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "D．薬価削除予定",
    "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "outlook": "エ. － 2027年10月在庫消尽見込み",
+   "new": true,
    "spec": "１５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -126248,10 +126248,10 @@
    "generic": "ランソプラゾール",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "D．薬価削除予定",
    "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "outlook": "エ. － 2027年2月在庫消尽見込み",
+   "new": true,
    "spec": "３０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -126581,7 +126581,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "20261202",
    "since": ""
@@ -126596,7 +126596,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "20261202",
    "since": ""
@@ -126881,7 +126881,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. － 2026/11/30",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261202",
    "since": "20261202"
@@ -126896,7 +126896,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. － 2026/11/30",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -126911,7 +126911,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. － 2026/11/30",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -135266,7 +135266,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. － 2026/11/30",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -138131,7 +138131,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｇ",
    "upd": "20261202",
    "since": "20261202"
@@ -145781,7 +145781,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１錠",
    "upd": "20261202",
    "since": "20261202"
@@ -157266,15 +157266,15 @@
    "name": "インタール吸入液１％",
    "maker": "サノフィ",
    "generic": "クロモグリク酸ナトリウム",
-   "ship": "stop",
-   "ship_raw": "⑤供給停止",
-   "vol": "C．出荷停止",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１％２ｍＬ１管",
-   "upd": "20250912",
-   "since": "20250912"
+   "upd": "20261203",
+   "since": ""
   },
   "1319717Q1413": {
    "yj": "1319717Q1413",
@@ -163900,8 +163900,8 @@
    "ship_raw": "②限定出荷（自社の事情）",
    "vol": "B．出荷量減少",
    "reason": "２．原材料調達上の問題",
-   "outlook": "ア. あり 2027年3月",
-   "new": false,
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "１ｇ",
    "upd": "20260202",
    "since": "20260202"
@@ -164336,7 +164336,7 @@
    "vol": "A．出荷量通常",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "０．１％１ｇ",
    "upd": "20260428",
    "since": "20260428"
@@ -164951,7 +164951,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｍＬ",
    "upd": "20261202",
    "since": "20261202"
@@ -166376,7 +166376,7 @@
    "vol": "A．出荷量通常",
    "reason": "８．その他の理由",
    "outlook": "ア. あり 2027年1月中旬",
-   "new": true,
+   "new": false,
    "spec": "３ｍＬ２キット１組",
    "upd": "20261202",
    "since": "20261202"
@@ -172761,15 +172761,15 @@
    "name": "ハイアミン液１０％",
    "maker": "アルフレッサファーマ",
    "generic": "ベンゼトニウム塩化物",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
+   "ship": "stop",
+   "ship_raw": "⑤供給停止",
    "vol": "D．薬価削除予定",
-   "reason": "７．－",
-   "outlook": "エ. － 2026/10",
-   "new": false,
+   "reason": "６．薬価削除",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１０％１０ｍＬ",
-   "upd": "",
-   "since": ""
+   "upd": "20261203",
+   "since": "20261203"
   },
   "2790820Q1032": {
    "yj": "2790820Q1032",
@@ -176396,7 +176396,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261202",
    "since": ""
@@ -176411,7 +176411,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261202",
    "since": ""
@@ -180326,7 +180326,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．３％５ｍＬ１瓶",
    "upd": "20261202",
    "since": ""
@@ -214091,7 +214091,7 @@
    "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ５０ｍＬ１瓶",
    "upd": "20261202",
    "since": "20261202"
@@ -221456,7 +221456,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５％５ｍＬ１管",
    "upd": "",
    "since": ""
@@ -221471,7 +221471,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５％１０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -221486,7 +221486,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％５ｍＬ１管",
    "upd": "",
    "since": ""
@@ -221501,7 +221501,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -221516,7 +221516,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２％５ｍＬ１管",
    "upd": "",
    "since": ""
@@ -221531,7 +221531,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２％１０ｍＬ１管",
    "upd": "",
    "since": ""

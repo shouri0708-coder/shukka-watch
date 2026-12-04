@@ -8776,5 +8776,27 @@
   "to": "limited",
   "reason": "３．製造トラブル（製造委託を含む）",
   "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261203",
+  "type": "resolved",
+  "yj": "2259701G1063",
+  "name": "インタール吸入液１％",
+  "maker": "サノフィ",
+  "from": "stop",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261203",
+  "type": "new",
+  "yj": "2616701Q1055",
+  "name": "ハイアミン液１０％",
+  "maker": "アルフレッサファーマ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. －"
  }
 ]
