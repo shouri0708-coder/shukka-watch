@@ -8798,5 +8798,104 @@
   "to": "stop",
   "reason": "６．薬価削除",
   "outlook": "エ. －"
+ },
+ {
+  "date": "20261204",
+  "type": "new",
+  "yj": "4291010F1171",
+  "name": "アナストロゾール錠１ｍｇ「トーワ」",
+  "maker": "東和薬品",
+  "from": "normal",
+  "to": "limited",
+  "reason": "３．製造トラブル（製造委託を含む）",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261204",
+  "type": "resolved",
+  "yj": "2329022H1094",
+  "name": "オメプラゾール錠２０「ＳＷ」",
+  "maker": "メディサ新薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261204",
+  "type": "new",
+  "yj": "6290005F1300",
+  "name": "テルビナフィン錠１２５ｍｇ「トーワ」",
+  "maker": "東和薬品",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261204",
+  "type": "new",
+  "yj": "4291009F1217",
+  "name": "ビカルタミド錠８０ｍｇ「トーワ」",
+  "maker": "東和薬品",
+  "from": "normal",
+  "to": "limited",
+  "reason": "３．製造トラブル（製造委託を含む）",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261204",
+  "type": "new",
+  "yj": "2160002F1125",
+  "name": "ミドドリン塩酸塩錠２ｍｇ「トーワ」",
+  "maker": "東和薬品",
+  "from": "normal",
+  "to": "limited",
+  "reason": "３．製造トラブル（製造委託を含む）",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261204",
+  "type": "resolved",
+  "yj": "2615703X1086",
+  "name": "消毒用エタノール（兼一）",
+  "maker": "兼一薬品工業",
+  "from": "stop",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261204",
+  "type": "resolved",
+  "yj": "2699801V1050",
+  "name": "スクロードパスタ",
+  "maker": "日興製薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261204",
+  "type": "worse",
+  "yj": "4222400D1024",
+  "name": "注射用メソトレキセート５ｍｇ",
+  "maker": "ファイザー",
+  "from": "limited",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. － 在庫がなくなり次第販売終了を予定"
+ },
+ {
+  "date": "20261204",
+  "type": "worse",
+  "yj": "4222400D2020",
+  "name": "注射用メソトレキセート５０ｍｇ",
+  "maker": "ファイザー",
+  "from": "limited",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. － 在庫がなくなり次第販売終了を予定"
  }
 ]
