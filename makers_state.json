@@ -28030,5 +28030,45 @@
 "date": "20261204",
 "src": "https://zensei-med.jp/news/",
 "first_seen": "20261204"
+},
+"https://www.tatsumi-kagaku.com/public/info_medical/information.php?submit_detail=1&if_id=1145": {
+"maker": "辰巳化学",
+"title": "販売中止品目の経過措置期間に係るご案内",
+"url": "https://www.tatsumi-kagaku.com/public/info_medical/information.php?submit_detail=1&if_id=1145",
+"date": "20261204",
+"src": "https://www.tatsumi-kagaku.com/public/info_medical/information.php",
+"first_seen": "20261204"
+},
+"https://www.tatsumi-kagaku.com/public/info_medical/information.php?submit_detail=1&if_id=1144": {
+"maker": "辰巳化学",
+"title": "ベニジピン塩酸塩錠2mg・4mg・8mg「TCK」販売中止のご案内",
+"url": "https://www.tatsumi-kagaku.com/public/info_medical/information.php?submit_detail=1&if_id=1144",
+"date": "20261204",
+"src": "https://www.tatsumi-kagaku.com/public/info_medical/information.php",
+"first_seen": "20261204"
+},
+"https://med.nipro.co.jp/sfsites/c/sfc/servlet.shepherd/version/download/068Q800001ZjLI9IAN": {
+"maker": "ニプロ",
+"title": "アンブロキソール塩酸塩錠15mg｢NP｣ 包装中止・新包装発売・包装変更（PTPシート等）のご案内",
+"url": "https://med.nipro.co.jp/sfsites/c/sfc/servlet.shepherd/version/download/068Q800001ZjLI9IAN",
+"date": "20261207",
+"src": "https://med.nipro.co.jp/ph_news",
+"first_seen": "20261207"
+},
+"https://med.nipro.co.jp/sfsites/c/sfc/servlet.shepherd/version/download/068Q800001ZhGRVIA3": {
+"maker": "ニプロ",
+"title": "【更新】レボホリナート点滴静注用25mg／100mg「NP」 販売中止品のご案内",
+"url": "https://med.nipro.co.jp/sfsites/c/sfc/servlet.shepherd/version/download/068Q800001ZhGRVIA3",
+"date": "20261207",
+"src": "https://med.nipro.co.jp/ph_news",
+"first_seen": "20261207"
+},
+"https://med.mochida.co.jp/etc/img/flo-d202612.pdf": {
+"maker": "持田製薬",
+"title": "『フロリードDクリーム1%』 限定出荷解除のご案内 PDFファイル",
+"url": "https://med.mochida.co.jp/etc/img/flo-d202612.pdf",
+"date": "20261201",
+"src": "https://med.mochida.co.jp/products/",
+"first_seen": "20261201"
 }
 }
