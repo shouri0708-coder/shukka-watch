@@ -1,5 +1,5 @@
 {
- "asof": "20261208",
+ "asof": "20261209",
  "items": {
   "4419002B1033": {
    "yj": "4419002B1033",
@@ -6191,7 +6191,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -10136,7 +10136,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -12311,7 +12311,7 @@
    "vol": "C．出荷停止",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "３５ｍｇ１錠",
    "upd": "20261208",
    "since": "20260915"
@@ -13631,7 +13631,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -14486,7 +14486,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -21731,7 +21731,7 @@
    "vol": "C．出荷停止",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "20261208",
    "since": "20260831"
@@ -24296,7 +24296,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１ｇ",
    "upd": "20261208",
    "since": ""
@@ -24311,7 +24311,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１ｇ",
    "upd": "20261208",
    "since": ""
@@ -51481,6 +51481,66 @@
    "upd": "20261207",
    "since": ""
   },
+  "3969010F1077": {
+   "yj": "3969010F1077",
+   "name": "シタグリプチン錠２５ｍｇ「日新」",
+   "maker": "日新製薬",
+   "generic": "シタグリプチンリン酸塩",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "２５ｍｇ１錠",
+   "upd": "20261209",
+   "since": ""
+  },
+  "3969010F2073": {
+   "yj": "3969010F2073",
+   "name": "シタグリプチン錠５０ｍｇ「日新」",
+   "maker": "日新製薬",
+   "generic": "シタグリプチンリン酸塩",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "５０ｍｇ１錠",
+   "upd": "20261209",
+   "since": ""
+  },
+  "3969010F3070": {
+   "yj": "3969010F3070",
+   "name": "シタグリプチン錠１００ｍｇ「日新」",
+   "maker": "日新製薬",
+   "generic": "シタグリプチンリン酸塩",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１００ｍｇ１錠",
+   "upd": "20261209",
+   "since": ""
+  },
+  "3969010F4076": {
+   "yj": "3969010F4076",
+   "name": "シタグリプチン錠１２．５ｍｇ「日新」",
+   "maker": "日新製薬",
+   "generic": "シタグリプチンリン酸塩",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１２．５ｍｇ１錠",
+   "upd": "20261209",
+   "since": ""
+  },
   "3969010F1034": {
    "yj": "3969010F1034",
    "name": "ジャヌビア錠２５ｍｇ",
@@ -52271,7 +52331,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20261208",
    "since": ""
@@ -52676,7 +52736,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "20261120",
    "since": ""
@@ -58000,8 +58060,8 @@
    "ship_raw": "①通常出荷",
    "vol": "D．薬価削除予定",
    "reason": "７．－",
-   "outlook": "エ. － 2026年12月ごろ在庫消尽見込み",
-   "new": false,
+   "outlook": "エ. － 2027年2月ごろ在庫消尽見込み",
+   "new": true,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -59861,7 +59921,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -68576,7 +68636,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｇ",
    "upd": "20261208",
    "since": ""
@@ -81506,7 +81566,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -81611,7 +81671,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -81656,7 +81716,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -81926,7 +81986,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -88496,7 +88556,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20261208",
    "since": "20260831"
@@ -88511,7 +88571,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20251202",
    "since": "20251202"
@@ -103556,7 +103616,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "20261208",
    "since": "20261208"
@@ -103736,7 +103796,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -106961,7 +107021,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "20261208",
    "since": "20260525"
@@ -108281,7 +108341,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -110501,7 +110561,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１６ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -112446,30 +112506,30 @@
    "name": "ポリフル細粒８３．３％",
    "maker": "ヴィアトリス製薬",
    "generic": "ポリカルボフィルカルシウム",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "８３．３％１ｇ",
-   "upd": "20260327",
-   "since": "20260327"
+   "upd": "20261209",
+   "since": ""
   },
   "2399011F1030": {
    "yj": "2399011F1030",
    "name": "ポリフル錠５００ｍｇ",
    "maker": "ヴィアトリス製薬",
    "generic": "ポリカルボフィルカルシウム",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "５００ｍｇ１錠",
-   "upd": "20260327",
-   "since": "20260327"
+   "upd": "20261209",
+   "since": ""
   },
   "2399011C1069": {
    "yj": "2399011C1069",
@@ -115076,7 +115136,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -115091,7 +115151,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -124986,30 +125046,30 @@
    "name": "パリエット錠１０ｍｇ",
    "maker": "エーザイ",
    "generic": "ラベプラゾールナトリウム",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
    "vol": "A．出荷量通常",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１０ｍｇ１錠",
-   "upd": "20260511",
-   "since": "20260511"
+   "upd": "20261209",
+   "since": ""
   },
   "2329028F2020": {
    "yj": "2329028F2020",
    "name": "パリエット錠２０ｍｇ",
    "maker": "エーザイ",
    "generic": "ラベプラゾールナトリウム",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
-   "vol": "A．出荷量通常",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "Aプラス．出荷量増加",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "２０ｍｇ１錠",
-   "upd": "20260511",
-   "since": "20260511"
+   "upd": "20261209",
+   "since": ""
   },
   "2329028F3026": {
    "yj": "2329028F3026",
@@ -125261,7 +125321,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -125276,7 +125336,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -128651,7 +128711,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -128699,6 +128759,21 @@
    "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
+   "since": ""
+  },
+  "3969014F1075": {
+   "yj": "3969014F1075",
+   "name": "リナグリプチン錠５ｍｇ「日新」",
+   "maker": "日新製薬",
+   "generic": "リナグリプチン水和物",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "５ｍｇ１錠",
+   "upd": "20261209",
    "since": ""
   },
   "2399017F1020": {
@@ -129356,7 +129431,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５μｇ１錠",
    "upd": "20261208",
    "since": ""
@@ -137921,7 +137996,7 @@
    "vol": "B．出荷量減少",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261208",
    "since": "20261208"
@@ -157121,7 +157196,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261208",
    "since": ""
@@ -162566,7 +162641,7 @@
    "vol": "B．出荷量減少",
    "reason": "８．その他の理由",
    "outlook": "ア. あり 2027年2月中旬頃",
-   "new": true,
+   "new": false,
    "spec": "０．５％１ｍＬ",
    "upd": "20261208",
    "since": "20261208"
@@ -174306,15 +174381,15 @@
    "name": "フロリードＤクリーム１％",
    "maker": "持田製薬",
    "generic": "ミコナゾール硝酸塩",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
    "vol": "A．出荷量通常",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１％１ｇ",
-   "upd": "20260728",
-   "since": "20260728"
+   "upd": "20261209",
+   "since": ""
   },
   "1139700Q1029": {
    "yj": "1139700Q1029",
@@ -198701,7 +198776,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％２ｍＬ１管",
    "upd": "",
    "since": ""
@@ -204731,7 +204806,7 @@
    "vol": "C．出荷停止",
    "reason": "２．原材料調達上の問題",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "１ｍＬ１管",
    "upd": "20261208",
    "since": "20261208"
@@ -210116,7 +210191,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｇ１瓶",
    "upd": "20261208",
    "since": "20261208"

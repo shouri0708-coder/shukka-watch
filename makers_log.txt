@@ -5,19 +5,19 @@
 日本ジェネリック: 33件
 第一三共エスファ: 280件
 EAファーマ: 8件
-塩野義製薬: 18件
+塩野義製薬: 19件
 興和: 8件
 丸石製薬: 10件
 辰巳化学: 293件
 岩城製薬: 226件
 東洋製薬化成: 46件
 皇漢堂製薬: 8件
-全星薬品工業: ERROR ConnectTimeout: HTTPSConnectionPool(host='zensei-med.jp', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='zensei-med.jp', port=443) at 0x71b70c535010>, 'Connection to zensei-med.jp timed out. (connect timeout=30)'))
+全星薬品工業: 28件
 三和化学研究所: 52件
-日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x71b70c62d400>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
+日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x702df1bf2d20>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
 参天製薬: 50件
   gate click: はい
-キョーリンリメディオ: 2件
+キョーリンリメディオ: 4件
   gate click: はい
 高田製薬: 92件
 共和薬品工業: 0件
@@ -28,9 +28,7 @@ EAファーマ: 8件
   gate click: 医療従事者向け情報
   gate click: 医療従事者向け情報
 サンド: 299件
-大正製薬: ERROR TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://medical.taisho.co.jp/medical/di-news/", waiting until "domcontentloaded"
-
+  gate click: 医療関係者です
+大正製薬: 47件
 持田製薬: 109件
-新規 2件 / 出力 478件
+新規 4件 / 出力 482件

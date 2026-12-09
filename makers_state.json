@@ -28142,5 +28142,37 @@
 "date": "20261208",
 "src": "https://med.sawai.co.jp/con_list.php",
 "first_seen": "20261208"
+},
+"https://med.shionogi.co.jp/news/package/2026/261209-1_pdf.html": {
+"maker": "塩野義製薬",
+"title": "ブイタマークリーム0.5％ 10本入包装の出荷一時停止のお知らせ",
+"url": "https://med.shionogi.co.jp/news/package/2026/261209-1_pdf.html",
+"date": "20261209",
+"src": "https://med.shionogi.co.jp/news/package.html",
+"first_seen": "20261209"
+},
+"https://www.med.kyorin-rmd.com/news/pdf/2026/261210genteisyukka.pdf": {
+"maker": "キョーリンリメディオ",
+"title": "【限定出荷のご案内】アムロジピンOD錠5mg「杏林」",
+"url": "https://www.med.kyorin-rmd.com/news/pdf/2026/261210genteisyukka.pdf",
+"date": "20261210",
+"src": "https://www.med.kyorin-rmd.com/news/",
+"first_seen": "20261210"
+},
+"https://www.med.kyorin-rmd.com/news/pdf/2026/261210ichibuchushi.pdf": {
+"maker": "キョーリンリメディオ",
+"title": "【一部包装の販売中止のご案内】エソメプラゾールカプセル10mg「杏林」、ミルタザピン錠15mg「杏林」",
+"url": "https://www.med.kyorin-rmd.com/news/pdf/2026/261210ichibuchushi.pdf",
+"date": "20261210",
+"src": "https://www.med.kyorin-rmd.com/news/",
+"first_seen": "20261210"
+},
+"https://www.med.kyorin-rmd.com/news/pdf/2026/20261210kyokyujyokyo_list.xlsx": {
+"maker": "キョーリンリメディオ",
+"title": "「供給状況一覧」を更新しました",
+"url": "https://www.med.kyorin-rmd.com/news/pdf/2026/20261210kyokyujyokyo_list.xlsx",
+"date": "20261210",
+"src": "https://www.med.kyorin-rmd.com/news/",
+"first_seen": "20261210"
 }
 }

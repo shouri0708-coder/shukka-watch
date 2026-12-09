@@ -9249,5 +9249,60 @@
   "to": "stop",
   "reason": "６．薬価削除",
   "outlook": "エ. －"
+ },
+ {
+  "date": "20261209",
+  "type": "resolved",
+  "yj": "2399011C1050",
+  "name": "ポリフル細粒８３．３％",
+  "maker": "ヴィアトリス製薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261209",
+  "type": "resolved",
+  "yj": "2399011F1030",
+  "name": "ポリフル錠５００ｍｇ",
+  "maker": "ヴィアトリス製薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261209",
+  "type": "resolved",
+  "yj": "2329028F1023",
+  "name": "パリエット錠１０ｍｇ",
+  "maker": "エーザイ",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261209",
+  "type": "resolved",
+  "yj": "2329028F2020",
+  "name": "パリエット錠２０ｍｇ",
+  "maker": "エーザイ",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261209",
+  "type": "resolved",
+  "yj": "2655702N1060",
+  "name": "フロリードＤクリーム１％",
+  "maker": "持田製薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
  }
 ]
