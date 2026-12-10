@@ -75,7 +75,7 @@
 "maker": "日医工",
 "title": "供給状況に関するお知らせを の情報に更新しました。",
 "url": "https://www.nichiiko.co.jp/medicine/significant/excel_index.php",
-"date": "20261203",
+"date": "20261210",
 "src": "https://www.nichiiko.co.jp/medicine/whatsnew/index.php",
 "first_seen": "20260930"
 },
@@ -28173,6 +28173,150 @@
 "url": "https://www.med.kyorin-rmd.com/news/pdf/2026/20261210kyokyujyokyo_list.xlsx",
 "date": "20261210",
 "src": "https://www.med.kyorin-rmd.com/news/",
+"first_seen": "20261210"
+},
+"https://med.sawai.co.jp/file/pr27_4580_1.pdf": {
+"maker": "沢井製薬",
+"title": "一部製品 限定出荷解除のお知らせ",
+"url": "https://med.sawai.co.jp/file/pr27_4580_1.pdf",
+"date": "20261208",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261208"
+},
+"https://med.sawai.co.jp/file/pr115_4658_1.pdf": {
+"maker": "沢井製薬",
+"title": "製品の供給状況一覧を更新しました。",
+"url": "https://med.sawai.co.jp/file/pr115_4658_1.pdf",
+"date": "20261208",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261208"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-セレコキシブ錠100mg「トーワ」": {
+"maker": "東和薬品",
+"title": "セレコキシブ錠100mg「トーワ」 限定出荷追加",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-セレコキシブ錠100mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ロピニロール徐放錠8mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ロピニロール徐放錠8mg「トーワ」 限定出荷追加",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ロピニロール徐放錠8mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-メマンチン塩酸塩OD錠5mg「トーワ」": {
+"maker": "東和薬品",
+"title": "メマンチン塩酸塩OD錠5mg「トーワ」 限定出荷追加",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-メマンチン塩酸塩OD錠5mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-アテノロール錠25mg「トーワ」": {
+"maker": "東和薬品",
+"title": "アテノロール錠25mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-アテノロール錠25mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-フルスルチアミン錠25mg「トーワ」": {
+"maker": "東和薬品",
+"title": "フルスルチアミン錠25mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-フルスルチアミン錠25mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-アテノロール錠50mg「トーワ」": {
+"maker": "東和薬品",
+"title": "アテノロール錠50mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-アテノロール錠50mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-メトクロプラミド錠5mg「トーワ」": {
+"maker": "東和薬品",
+"title": "メトクロプラミド錠5mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-メトクロプラミド錠5mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-アムロジピンOD錠2.5mg「トーワ」": {
+"maker": "東和薬品",
+"title": "アムロジピンOD錠2.5mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-アムロジピンOD錠2.5mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-モンテルカストチュアブル錠5mg「トーワ」": {
+"maker": "東和薬品",
+"title": "モンテルカストチュアブル錠5mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-モンテルカストチュアブル錠5mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ジエノゲスト錠1mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ジエノゲスト錠1mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ジエノゲスト錠1mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ラベプラゾールNa錠10mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ラベプラゾールNa錠10mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ラベプラゾールNa錠10mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ゾルピデム酒石酸塩OD錠5mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ゾルピデム酒石酸塩OD錠5mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ゾルピデム酒石酸塩OD錠5mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ランソプラゾールOD錠15mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ランソプラゾールOD錠15mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ランソプラゾールOD錠15mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-トラニラストカプセル100mg「トーワ」": {
+"maker": "東和薬品",
+"title": "トラニラストカプセル100mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-トラニラストカプセル100mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ロラタジンOD錠10mg「トーワ」": {
+"maker": "東和薬品",
+"title": "ロラタジンOD錠10mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-ロラタジンOD錠10mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
+"first_seen": "20261210"
+},
+"https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-フェキソフェナジン塩酸塩錠60mg「トーワ」": {
+"maker": "東和薬品",
+"title": "フェキソフェナジン塩酸塩錠60mg「トーワ」 限定出荷解除",
+"url": "https://med.towayakuhin.co.jp/medical/product/information_supply.php#20261210-フェキソフェナジン塩酸塩錠60mg「トーワ」",
+"date": "20261210",
+"src": "https://med.towayakuhin.co.jp/medical/product/information_supply.php",
 "first_seen": "20261210"
 }
 }
