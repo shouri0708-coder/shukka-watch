@@ -28342,5 +28342,21 @@
 "date": "20261211",
 "src": "https://med.nipro.co.jp/ph_news",
 "first_seen": "20261211"
+},
+"https://med.sawai.co.jp/file/pr27_4615_3.pdf": {
+"maker": "沢井製薬",
+"title": "一部製品 限定出荷解除のお知らせ",
+"url": "https://med.sawai.co.jp/file/pr27_4615_3.pdf",
+"date": "20261208",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261208"
+},
+"https://med.sawai.co.jp/file/pr115_1530_1.pdf": {
+"maker": "沢井製薬",
+"title": "製品の供給状況一覧を更新しました。",
+"url": "https://med.sawai.co.jp/file/pr115_1530_1.pdf",
+"date": "20261208",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261208"
 }
 }
