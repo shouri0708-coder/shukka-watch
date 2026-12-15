@@ -9623,5 +9623,38 @@
   "to": "normal",
   "reason": "７．－",
   "outlook": "エ. －"
+ },
+ {
+  "date": "20261214",
+  "type": "new",
+  "yj": "6290005F1385",
+  "name": "テルビナフィン錠１２５ｍｇ「ニプロ」",
+  "maker": "ニプロ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. － 2026/12/04"
+ },
+ {
+  "date": "20261214",
+  "type": "new",
+  "yj": "6132418F1122",
+  "name": "セフタジジム静注用０．５ｇ「ＮＰ」",
+  "maker": "ニプロ",
+  "from": "normal",
+  "to": "limited",
+  "reason": "８．その他の理由",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261214",
+  "type": "new",
+  "yj": "6132418F2110",
+  "name": "セフタジジム静注用１ｇ「ＮＰ」",
+  "maker": "ニプロ",
+  "from": "normal",
+  "to": "limited",
+  "reason": "８．その他の理由",
+  "outlook": "ウ. 未定"
  }
 ]
