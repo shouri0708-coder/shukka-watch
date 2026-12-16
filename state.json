@@ -1,5 +1,5 @@
 {
- "asof": "20261215",
+ "asof": "20261216",
  "items": {
   "4419002B1033": {
    "yj": "4419002B1033",
@@ -4586,7 +4586,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５０ｍｇ５ｍＬ１包",
    "upd": "20261215",
    "since": ""
@@ -14486,7 +14486,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -14501,7 +14501,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -24131,7 +24131,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -24146,7 +24146,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -24161,7 +24161,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -30686,7 +30686,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -30701,7 +30701,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -30731,7 +30731,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -38216,7 +38216,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -38231,7 +38231,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -38246,7 +38246,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -51581,7 +51581,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -51596,7 +51596,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -51611,7 +51611,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -51626,7 +51626,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２．５ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -55316,7 +55316,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -60341,7 +60341,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68861,7 +68861,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -70131,15 +70131,15 @@
    "name": "チメピジウム臭化物錠３０ｍｇ「サワイ」",
    "maker": "沢井製薬",
    "generic": "チメピジウム臭化物水和物",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "ship": "limited",
+   "ship_raw": "③限定出荷（他社品の影響）",
+   "vol": "B．出荷量減少",
+   "reason": "１．需要増",
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "３０ｍｇ１錠",
-   "upd": "",
-   "since": ""
+   "upd": "20261216",
+   "since": "20261216"
   },
   "5100127X1027": {
    "yj": "5100127X1027",
@@ -72101,7 +72101,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -72161,7 +72161,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -72176,7 +72176,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -73061,7 +73061,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１カプセル",
    "upd": "20261215",
    "since": ""
@@ -75386,7 +75386,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20261215",
    "since": ""
@@ -75401,7 +75401,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20261215",
    "since": ""
@@ -79706,7 +79706,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％１ｇ",
    "upd": "",
    "since": ""
@@ -79721,7 +79721,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79736,7 +79736,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79751,7 +79751,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -82136,7 +82136,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -82556,7 +82556,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "20260701",
    "since": ""
@@ -86621,7 +86621,7 @@
    "vol": "B．出荷量減少",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20261215",
    "since": "20261215"
@@ -87246,15 +87246,15 @@
    "name": "バラシクロビル錠５００ｍｇ「ＤＳＥＰ」",
    "maker": "第一三共エスファ",
    "generic": "バラシクロビル塩酸塩",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
-   "reason": "８．その他の理由",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "５００ｍｇ１錠",
-   "upd": "20260520",
-   "since": "20260520"
+   "upd": "20261216",
+   "since": ""
   },
   "6250019F1233": {
    "yj": "6250019F1233",
@@ -87506,7 +87506,7 @@
    "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "20261215",
    "since": "20261215"
@@ -87521,7 +87521,7 @@
    "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "６ｍｇ１錠",
    "upd": "20261215",
    "since": "20261215"
@@ -87536,7 +87536,7 @@
    "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "９ｍｇ１錠",
    "upd": "20261215",
    "since": "20261215"
@@ -96431,7 +96431,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -100571,7 +100571,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００μｇ１錠",
    "upd": "",
    "since": ""
@@ -100586,7 +100586,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００μｇ１錠",
    "upd": "",
    "since": ""
@@ -100601,7 +100601,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４００μｇ１錠",
    "upd": "",
    "since": ""
@@ -108881,7 +108881,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -108896,7 +108896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -109601,7 +109601,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -110411,7 +110411,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261215",
    "since": ""
@@ -110426,7 +110426,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -110441,7 +110441,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -113121,15 +113121,15 @@
    "name": "ボリコナゾール錠２００ｍｇ「ＤＳＥＰ」",
    "maker": "第一三共エスファ",
    "generic": "ボリコナゾール",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
    "vol": "A．出荷量通常",
-   "reason": "８．その他の理由",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "２００ｍｇ１錠",
-   "upd": "20260525",
-   "since": "20260525"
+   "upd": "20261216",
+   "since": ""
   },
   "6179001F1082": {
    "yj": "6179001F1082",
@@ -117516,14 +117516,14 @@
    "name": "メサラジン錠５００ｍｇ「ケミファ」",
    "maker": "日本ケミファ",
    "generic": "メサラジン",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "stop",
+   "ship_raw": "⑤供給停止",
+   "vol": "C．出荷停止",
+   "reason": "８．その他の理由",
+   "outlook": "イ. なし",
+   "new": true,
    "spec": "５００ｍｇ１錠",
-   "upd": "20260727",
+   "upd": "20261216",
    "since": "20260727"
   },
   "6241017F1022": {
@@ -118851,15 +118851,15 @@
    "name": "メドロキシプロゲステロン酢酸エステル錠２００ｍｇ「Ｆ」",
    "maker": "富士製薬工業",
    "generic": "メドロキシプロゲステロン酢酸エステル",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
-   "vol": "A．出荷量通常",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "Aプラス．出荷量増加",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "２００ｍｇ１錠",
-   "upd": "20260227",
-   "since": "20260227"
+   "upd": "20261216",
+   "since": ""
   },
   "6419002F1131": {
    "yj": "6419002F1131",
@@ -121196,7 +121196,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -127301,7 +127301,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５μｇ１錠",
    "upd": "20261215",
    "since": "20261215"
@@ -127331,7 +127331,7 @@
    "vol": "D．薬価削除予定",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５μｇ１錠",
    "upd": "20261215",
    "since": "20261215"
@@ -129821,7 +129821,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -132236,7 +132236,7 @@
    "vol": "B．出荷量減少",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１錠",
    "upd": "20261215",
    "since": "20250606"
@@ -137066,7 +137066,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -137081,7 +137081,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "20261215",
    "since": ""
@@ -146921,7 +146921,7 @@
    "vol": "C．出荷停止",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "１０ｇ",
    "upd": "20261215",
    "since": "20260702"
@@ -148196,7 +148196,7 @@
    "vol": "C．出荷停止",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "１０ｇ",
    "upd": "20261215",
    "since": "20260702"
@@ -158306,7 +158306,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％２ｍＬ１管",
    "upd": "20261215",
    "since": ""
@@ -165716,7 +165716,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６０ｍｇ１個",
    "upd": "",
    "since": ""
@@ -169961,7 +169961,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％１ｇ",
    "upd": "",
    "since": ""
@@ -172931,7 +172931,7 @@
    "vol": "C．出荷停止",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "１０％１０ｍＬ",
    "upd": "20261215",
    "since": "20260702"
@@ -174636,14 +174636,14 @@
    "name": "マキサカルシトール軟膏２５μｇ／ｇ「イワキ」",
    "maker": "岩城製薬",
    "generic": "マキサカルシトール",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
+   "ship": "stop",
+   "ship_raw": "⑤供給停止",
+   "vol": "C．出荷停止",
    "reason": "４．品質トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": false,
+   "new": true,
    "spec": "０．００２５％１ｇ",
-   "upd": "20261106",
+   "upd": "20261216",
    "since": "20261106"
   },
   "2691702M1060": {
@@ -175611,15 +175611,15 @@
    "name": "カデックス軟膏分包４５ｍｇ",
    "maker": "スミス・アンド・ネフュー",
    "generic": "ヨウ素",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "ship": "stop",
+   "ship_raw": "⑤供給停止",
+   "vol": "C．出荷停止",
+   "reason": "８．その他の理由",
+   "outlook": "ア. あり 2027年1月初旬",
+   "new": true,
    "spec": "０．９％１ｇ",
-   "upd": "20260803",
-   "since": ""
+   "upd": "20261216",
+   "since": "20261216"
   },
   "2699704M3028": {
    "yj": "2699704M3028",
@@ -181556,7 +181556,7 @@
    "vol": "C．出荷停止",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "１ｇ",
    "upd": "20261215",
    "since": "20251031"
@@ -182891,7 +182891,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５，０００Ｋ単位１瓶",
    "upd": "",
    "since": ""
@@ -186176,7 +186176,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６００万国際単位１瓶（溶解液付）",
    "upd": "",
    "since": ""
@@ -191546,7 +191546,7 @@
    "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ア. あり 2027年1月限定出荷解除見込み",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ２０ｍＬ１管",
    "upd": "20261215",
    "since": "20261215"
@@ -192566,7 +192566,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２４，０００国際単位０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -194996,7 +194996,7 @@
    "vol": "A．出荷量通常",
    "reason": "８．その他の理由",
    "outlook": "ア. あり 2027年1月下旬目途",
-   "new": true,
+   "new": false,
    "spec": "６０．４７％５ｍＬ１筒",
    "upd": "20260723",
    "since": "20260723"
@@ -195011,7 +195011,7 @@
    "vol": "B．出荷量減少",
    "reason": "８．その他の理由",
    "outlook": "ア. あり 2027年1月下旬目途",
-   "new": true,
+   "new": false,
    "spec": "６０．４７％７．５ｍＬ１筒",
    "upd": "20261215",
    "since": "20261215"
@@ -195026,7 +195026,7 @@
    "vol": "A．出荷量通常",
    "reason": "８．その他の理由",
    "outlook": "ア. あり 2027年1月下旬目途",
-   "new": true,
+   "new": false,
    "spec": "６０．４７％１０ｍＬ１筒",
    "upd": "20261215",
    "since": "20261215"
@@ -195371,7 +195371,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１μｇ１ｍＬ１管",
    "upd": "",
    "since": ""
@@ -197106,15 +197106,15 @@
    "name": "グルカゴン注射用１単位「ＩＬＳ」",
    "maker": "ＩＬＳ",
    "generic": "グルカゴン",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
+   "ship": "limited",
+   "ship_raw": "③限定出荷（他社品の影響）",
    "vol": "A．出荷量通常",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "reason": "１．需要増",
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "１Ｕ．Ｓ．Ｐ．単位１瓶（溶解液付）",
-   "upd": "",
-   "since": ""
+   "upd": "20261216",
+   "since": "20261216"
   },
   "7229402D1036": {
    "yj": "7229402D1036",
@@ -203276,7 +203276,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203351,7 +203351,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203366,7 +203366,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203381,7 +203381,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203396,7 +203396,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203411,7 +203411,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203441,7 +203441,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６０μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203456,7 +203456,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２０μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -203471,7 +203471,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１８０μｇ０．５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -209471,7 +209471,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．７５ｍｇ５０ｍＬ１袋",
    "upd": "20261215",
    "since": ""
@@ -209486,7 +209486,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．７５ｍｇ５ｍＬ１筒",
    "upd": "20261215",
    "since": ""
@@ -211481,7 +211481,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５μｇ０．３ｍＬ１管",
    "upd": "",
    "since": ""
@@ -211496,7 +211496,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３００μｇ０．７ｍＬ１管",
    "upd": "",
    "since": ""
@@ -211541,7 +211541,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３００μｇ０．７ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -213671,7 +213671,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -215636,7 +215636,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３．６ｍｇ０．３６ｍＬ１キット",
    "upd": "",
    "since": ""
@@ -221201,7 +221201,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ５ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -222896,7 +222896,7 @@
    "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ア. あり 2027年3月末",
-   "new": true,
+   "new": false,
    "spec": "１ｍＬ１管",
    "upd": "20250930",
    "since": "20250930"
@@ -224981,7 +224981,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０μｇ１瓶",
    "upd": "",
    "since": ""
@@ -227391,14 +227391,14 @@
    "name": "クロスエイトＭＣ静注用２５０単位",
    "maker": "日本血液製剤機構",
    "generic": "乾燥濃縮人血液凝固第Ⅷ因子",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
    "vol": "A．出荷量通常",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "２５０単位１瓶（溶解液付）",
-   "upd": "",
+   "upd": "20261216",
    "since": ""
   },
   "6343406X6040": {
@@ -227421,14 +227421,14 @@
    "name": "クロスエイトＭＣ静注用５００単位",
    "maker": "日本血液製剤機構",
    "generic": "乾燥濃縮人血液凝固第Ⅷ因子",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
    "vol": "A．出荷量通常",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "５００単位１瓶（溶解液付）",
-   "upd": "",
+   "upd": "20261216",
    "since": ""
   },
   "6343406X8108": {
@@ -227436,14 +227436,14 @@
    "name": "クロスエイトＭＣ静注用１０００単位",
    "maker": "日本血液製剤機構",
    "generic": "乾燥濃縮人血液凝固第Ⅷ因子",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１，０００単位１瓶（溶解液付）",
-   "upd": "",
+   "upd": "20261216",
    "since": ""
   },
   "6343406X9023": {
@@ -227451,14 +227451,14 @@
    "name": "クロスエイトＭＣ静注用２０００単位",
    "maker": "日本血液製剤機構",
    "generic": "乾燥濃縮人血液凝固第Ⅷ因子",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "２，０００単位１瓶（溶解液付）",
-   "upd": "",
+   "upd": "20261216",
    "since": ""
   },
   "6343406Y1028": {
@@ -227466,14 +227466,14 @@
    "name": "クロスエイトＭＣ静注用３０００単位",
    "maker": "日本血液製剤機構",
    "generic": "乾燥濃縮人血液凝固第Ⅷ因子",
-   "ship": "limited",
-   "ship_raw": "②限定出荷（自社の事情）",
-   "vol": "B．出荷量減少",
-   "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "３，０００単位１瓶（溶解液付）",
-   "upd": "",
+   "upd": "20261216",
    "since": ""
   },
   "6343500D1027": {
