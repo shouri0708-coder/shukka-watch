@@ -10063,5 +10063,49 @@
   "to": "normal",
   "reason": "７．－",
   "outlook": "エ. －"
+ },
+ {
+  "date": "20261217",
+  "type": "new",
+  "yj": "7219412G2117",
+  "name": "イオパミドール３００注シリンジ５０ｍＬ「Ｆ」",
+  "maker": "富士製薬工業",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261217",
+  "type": "new",
+  "yj": "7219412P1099",
+  "name": "イオパミドール３７０注シリンジ５０ｍＬ「Ｆ」",
+  "maker": "富士製薬工業",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261217",
+  "type": "new",
+  "yj": "7219412P3075",
+  "name": "イオパミドール３７０注シリンジ６５ｍＬ「Ｆ」",
+  "maker": "富士製薬工業",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261217",
+  "type": "new",
+  "yj": "3999407D4032",
+  "name": "ナファモスタットメシル酸塩注射用１５０ｍｇ「ＡＹ」",
+  "maker": "陽進堂ホールディングス",
+  "from": "normal",
+  "to": "limited",
+  "reason": "８．その他の理由",
+  "outlook": "ア. あり 2027年4月"
  }
 ]
