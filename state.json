@@ -1,5 +1,5 @@
 {
- "asof": "20261217",
+ "asof": "20261218",
  "items": {
   "4419002B1033": {
    "yj": "4419002B1033",
@@ -266,7 +266,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -446,7 +446,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１錠",
    "upd": "20260709",
    "since": ""
@@ -851,7 +851,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1196,7 +1196,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０％１ｇ",
    "upd": "",
    "since": ""
@@ -1211,7 +1211,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1226,7 +1226,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1241,7 +1241,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８０％１ｇ",
    "upd": "20260807",
    "since": ""
@@ -1871,7 +1871,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1886,7 +1886,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1901,7 +1901,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1916,7 +1916,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1931,7 +1931,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -1946,7 +1946,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -2306,7 +2306,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -2321,7 +2321,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -4376,7 +4376,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -5531,7 +5531,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -5546,7 +5546,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -5966,7 +5966,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -6401,7 +6401,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -6416,7 +6416,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -6431,7 +6431,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１セット",
    "upd": "",
    "since": ""
@@ -6896,7 +6896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％１ｇ",
    "upd": "",
    "since": ""
@@ -6911,7 +6911,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -6926,7 +6926,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -7076,7 +7076,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -8456,7 +8456,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -8471,7 +8471,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -8486,7 +8486,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -8501,7 +8501,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -8516,7 +8516,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -8531,7 +8531,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -10871,7 +10871,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -10886,7 +10886,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -10901,7 +10901,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -10916,7 +10916,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -10931,7 +10931,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -10946,7 +10946,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１％３ｍＬ１包",
    "upd": "",
    "since": ""
@@ -10961,7 +10961,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１％６ｍＬ１包",
    "upd": "",
    "since": ""
@@ -10976,7 +10976,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１％１２ｍＬ１包",
    "upd": "",
    "since": ""
@@ -10991,7 +10991,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１％１ｍＬ１包",
    "upd": "",
    "since": ""
@@ -12086,7 +12086,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．４ｍｇ１錠",
    "upd": "20251010",
    "since": ""
@@ -12101,7 +12101,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．８ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -13076,7 +13076,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -13091,7 +13091,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -13376,7 +13376,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -13676,7 +13676,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４５ｍｇ１錠",
    "upd": "20260807",
    "since": ""
@@ -13691,7 +13691,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４５ｍｇ１カプセル",
    "upd": "20260512",
    "since": ""
@@ -14096,7 +14096,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -14141,7 +14141,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３００ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -14276,7 +14276,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３００ｍｇ１包",
    "upd": "",
    "since": ""
@@ -15011,7 +15011,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -15026,7 +15026,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -15566,7 +15566,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "20251010",
    "since": ""
@@ -15761,7 +15761,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -15776,7 +15776,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -16031,7 +16031,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -16046,7 +16046,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -16061,7 +16061,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -16376,7 +16376,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -16391,7 +16391,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "20260807",
    "since": ""
@@ -17648,10 +17648,10 @@
    "generic": "インチンコウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -17783,10 +17783,10 @@
    "generic": "ウイキョウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -17918,10 +17918,10 @@
    "generic": "ウコン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -18113,10 +18113,10 @@
    "generic": "ウヤク",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -18221,7 +18221,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -18986,7 +18986,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -19001,7 +19001,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -19016,7 +19016,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -19031,7 +19031,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -19511,7 +19511,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -19526,7 +19526,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -19541,7 +19541,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -20471,7 +20471,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -20486,7 +20486,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -20681,7 +20681,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -20696,7 +20696,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -21041,7 +21041,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -21056,7 +21056,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -21071,7 +21071,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -22286,7 +22286,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -22301,7 +22301,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -22316,7 +22316,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -22871,7 +22871,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -22886,7 +22886,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -22901,7 +22901,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -22916,7 +22916,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -23246,7 +23246,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -23486,7 +23486,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -23501,7 +23501,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -24521,7 +24521,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５μｇ１カプセル",
    "upd": "",
    "since": ""
@@ -24536,7 +24536,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．７５μｇ１カプセル",
    "upd": "",
    "since": ""
@@ -24599,6 +24599,36 @@
    "new": false,
    "spec": "０．７５μｇ１カプセル",
    "upd": "",
+   "since": ""
+  },
+  "3112006F1031": {
+   "yj": "3112006F1031",
+   "name": "エルデカルシトール錠０．５μｇ「トーワ」",
+   "maker": "東和薬品",
+   "generic": "エルデカルシトール",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "０．５μｇ１錠",
+   "upd": "20261218",
+   "since": ""
+  },
+  "3112006F2038": {
+   "yj": "3112006F2038",
+   "name": "エルデカルシトール錠０．７５μｇ「トーワ」",
+   "maker": "東和薬品",
+   "generic": "エルデカルシトール",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "０．７５μｇ１錠",
+   "upd": "20261218",
    "since": ""
   },
   "3112006M1057": {
@@ -25451,7 +25481,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -25538,10 +25568,10 @@
    "generic": "エンパグリフロジン・リナグリプチン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -25553,10 +25583,10 @@
    "generic": "エンパグリフロジン・リナグリプチン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -25583,10 +25613,10 @@
    "generic": "オウギ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -25598,10 +25628,10 @@
    "generic": "オウギ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -26273,10 +26303,10 @@
    "generic": "オウヒ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -26333,10 +26363,10 @@
    "generic": "オウレン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -26726,7 +26756,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -26741,7 +26771,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２％１ｇ",
    "upd": "",
    "since": ""
@@ -27446,7 +27476,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -27866,7 +27896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -28841,7 +28871,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "",
    "since": ""
@@ -28856,7 +28886,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -28871,7 +28901,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -28886,7 +28916,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -30866,7 +30896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -30881,7 +30911,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -30896,7 +30926,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -31718,10 +31748,10 @@
    "generic": "カシュウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -31928,10 +31958,10 @@
    "generic": "カッコウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -31988,10 +32018,10 @@
    "generic": "カッコン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -32696,7 +32726,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -32801,7 +32831,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -32816,7 +32846,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -32906,7 +32936,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -33236,7 +33266,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -33251,7 +33281,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -33266,7 +33296,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -33596,7 +33626,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２５μｇ１カプセル",
    "upd": "",
    "since": ""
@@ -33611,7 +33641,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５μｇ１カプセル",
    "upd": "",
    "since": ""
@@ -34376,7 +34406,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -34391,7 +34421,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -34406,7 +34436,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１．２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -34421,7 +34451,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -34688,10 +34718,10 @@
    "generic": "カロコン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -34853,10 +34883,10 @@
    "generic": "カロニン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -35354,6 +35384,21 @@
    "new": false,
    "spec": "１２ｍｇ１錠",
    "upd": "",
+   "since": ""
+  },
+  "2149040F4394": {
+   "yj": "2149040F4394",
+   "name": "カンデサルタン錠１２ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "カンデサルタンシレキセチル",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１２ｍｇ１錠",
+   "upd": "20261218",
    "since": ""
   },
   "2149040F1026": {
@@ -36848,10 +36893,10 @@
    "generic": "キキョウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -37433,10 +37478,10 @@
    "generic": "キッピ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -37628,10 +37673,10 @@
    "generic": "キョウカツ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -37703,10 +37748,10 @@
    "generic": "キョウニン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -39263,10 +39308,10 @@
    "generic": "クコシ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -39353,10 +39398,10 @@
    "generic": "クジン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -39851,7 +39896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "20251112",
    "since": ""
@@ -39866,7 +39911,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１ｇ",
    "upd": "",
    "since": ""
@@ -40346,7 +40391,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１．２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -40361,7 +40406,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -41021,7 +41066,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -41036,7 +41081,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -41051,7 +41096,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -41966,7 +42011,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -41981,7 +42026,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -42641,7 +42686,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -42656,7 +42701,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -42671,7 +42716,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -43421,7 +43466,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -43436,7 +43481,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -43643,10 +43688,10 @@
    "generic": "ケイガイ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -44063,10 +44108,10 @@
    "generic": "ケツメイシ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -44186,7 +44231,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -44201,7 +44246,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１％１ｇ",
    "upd": "",
    "since": ""
@@ -44381,7 +44426,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -44423,10 +44468,10 @@
    "generic": "ケンゴシ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -44978,10 +45023,10 @@
    "generic": "コウイ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -45308,10 +45353,10 @@
    "generic": "コウジン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１ｇ",
    "upd": "",
    "since": ""
@@ -45653,10 +45698,10 @@
    "generic": "コウベイ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -45683,10 +45728,10 @@
    "generic": "コウボク",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -45863,10 +45908,10 @@
    "generic": "コウボク",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -46148,10 +46193,10 @@
    "generic": "ゴシュユ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -46571,7 +46616,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -46586,7 +46631,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -46601,7 +46646,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -46616,7 +46661,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -46943,10 +46988,10 @@
    "generic": "ゴマ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -47726,7 +47771,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -47741,7 +47786,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -48431,7 +48476,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -48446,7 +48491,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -48683,10 +48728,10 @@
    "generic": "サンキライ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -49088,10 +49133,10 @@
    "generic": "サンシシ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -49328,10 +49373,10 @@
    "generic": "サンショウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -49568,10 +49613,10 @@
    "generic": "サンソウニン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -50066,7 +50111,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -50751,15 +50796,15 @@
    "name": "シクロスポリンカプセル１０ｍｇ「ＢＭＤ」",
    "maker": "ビオメディクス",
    "generic": "シクロスポリン",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
+   "ship": "limited",
+   "ship_raw": "②限定出荷（自社の事情）",
    "vol": "Aプラス．出荷量増加",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "reason": "４．品質トラブル（製造委託を含む）",
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "１０ｍｇ１カプセル",
-   "upd": "20260806",
-   "since": ""
+   "upd": "20261218",
+   "since": "20261218"
   },
   "3999004M4087": {
    "yj": "3999004M4087",
@@ -50966,7 +51011,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -52013,10 +52058,10 @@
    "generic": "シツリシ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -53558,10 +53603,10 @@
    "generic": "シャジン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -53588,10 +53633,10 @@
    "generic": "シャゼンシ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -54173,10 +54218,10 @@
    "generic": "ショウキョウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -54518,10 +54563,10 @@
    "generic": "ショウバク",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -54548,10 +54593,10 @@
    "generic": "ショウマ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -54806,7 +54851,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "20260709",
    "since": ""
@@ -54821,7 +54866,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６０ｍｇ１錠",
    "upd": "20260709",
    "since": ""
@@ -54836,7 +54881,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１カプセル",
    "upd": "20260807",
    "since": ""
@@ -54851,7 +54896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１カプセル",
    "upd": "20260807",
    "since": ""
@@ -55181,7 +55226,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "20260909",
    "since": ""
@@ -55481,7 +55526,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -55496,7 +55541,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -55721,7 +55766,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -56468,10 +56513,10 @@
    "generic": "シンイ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -56756,7 +56801,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -56771,7 +56816,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -56786,7 +56831,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -57341,7 +57386,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１カプセル",
    "upd": "20250909",
    "since": ""
@@ -57356,7 +57401,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１カプセル",
    "upd": "20250909",
    "since": ""
@@ -57806,7 +57851,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -57821,7 +57866,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -57836,7 +57881,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -58106,7 +58151,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -58286,7 +58331,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -58301,7 +58346,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -58316,7 +58361,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -58331,7 +58376,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -59576,7 +59621,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "20251112",
    "since": ""
@@ -59606,7 +59651,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "20260312",
    "since": ""
@@ -60071,7 +60116,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "20260831",
    "since": ""
@@ -60746,7 +60791,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -60761,7 +60806,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -60776,7 +60821,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -61676,7 +61721,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -62711,7 +62756,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -63338,10 +63383,10 @@
    "generic": "ソウハクヒ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -64061,7 +64106,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -64076,7 +64121,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -64241,7 +64286,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -64256,7 +64301,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -64328,10 +64373,10 @@
    "generic": "ソボク",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -64946,7 +64991,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -64961,7 +65006,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -64976,7 +65021,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -64991,7 +65036,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -65396,7 +65441,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -65498,10 +65543,10 @@
    "generic": "ダイオウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -65963,10 +66008,10 @@
    "generic": "ダイフクヒ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -67241,7 +67286,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -67256,7 +67301,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68126,7 +68171,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68321,7 +68366,7 @@
    "vol": "B．出荷量減少",
    "reason": "８．その他の理由",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "０．２ｍｇ１錠",
    "upd": "20260113",
    "since": "20260113"
@@ -68456,7 +68501,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68471,7 +68516,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68591,7 +68636,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68606,7 +68651,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68876,7 +68921,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68891,7 +68936,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -68961,15 +69006,15 @@
    "name": "タンニン酸アルブミン「ＶＴＲＳ」原末",
    "maker": "ヴィアトリス・ヘルスケア",
    "generic": "タンニン酸アルブミン",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "ship": "stop",
+   "ship_raw": "⑤供給停止",
+   "vol": "C．出荷停止",
+   "reason": "８．その他の理由",
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "１ｇ",
-   "upd": "20261208",
-   "since": ""
+   "upd": "20261218",
+   "since": "20261218"
   },
   "2312001X1073": {
    "yj": "2312001X1073",
@@ -69056,7 +69101,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％１ｇ",
    "upd": "",
    "since": ""
@@ -69071,7 +69116,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -69086,7 +69131,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -69416,7 +69461,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -69926,7 +69971,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -70148,10 +70193,10 @@
    "generic": "チモ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -70313,10 +70358,10 @@
    "generic": "チャヨウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -70358,10 +70403,10 @@
    "generic": "チョウジ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -70583,10 +70628,10 @@
    "generic": "チョウトウコウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -70658,10 +70703,10 @@
    "generic": "チョウトウコウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -70688,10 +70733,10 @@
    "generic": "チョレイ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -70853,10 +70898,10 @@
    "generic": "チンピ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -71186,7 +71231,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -71636,7 +71681,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠（テガフール相当量）",
    "upd": "",
    "since": ""
@@ -71651,7 +71696,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠（テガフール相当量）",
    "upd": "",
    "since": ""
@@ -72836,7 +72881,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -75758,10 +75803,10 @@
    "generic": "トウガシ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -76961,7 +77006,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -76976,7 +77021,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -76991,7 +77036,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -77006,7 +77051,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -77363,10 +77408,10 @@
    "generic": "ドクカツ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -77873,10 +77918,10 @@
    "generic": "トチュウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -79016,7 +79061,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５％１ｇ",
    "upd": "",
    "since": ""
@@ -79031,7 +79076,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79046,7 +79091,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79061,7 +79106,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79076,7 +79121,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79091,7 +79136,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79106,7 +79151,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -79886,7 +79931,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "20261013",
    "since": ""
@@ -80456,7 +80501,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -80471,7 +80516,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -81011,7 +81056,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -82091,7 +82136,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "",
    "since": ""
@@ -82106,7 +82151,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -82121,7 +82166,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -82241,7 +82286,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -82481,7 +82526,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０，０００単位１ｇ１包",
    "upd": "",
    "since": ""
@@ -82496,7 +82541,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５，０００単位０．５ｇ１包",
    "upd": "",
    "since": ""
@@ -82616,7 +82661,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -82646,7 +82691,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20260909",
    "since": ""
@@ -83321,7 +83366,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -83336,7 +83381,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -83351,7 +83396,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -83933,10 +83978,10 @@
    "generic": "ナンテンジツ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -84416,7 +84461,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "",
    "since": ""
@@ -84431,7 +84476,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -84746,7 +84791,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -84761,7 +84806,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85091,7 +85136,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85106,7 +85151,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85121,7 +85166,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85136,7 +85181,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85151,7 +85196,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85166,7 +85211,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -85181,7 +85226,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -85496,7 +85541,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85511,7 +85556,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -85838,10 +85883,10 @@
    "generic": "ニンドウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -86081,7 +86126,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -86096,7 +86141,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -86231,7 +86276,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -86246,7 +86291,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -86948,10 +86993,10 @@
    "generic": "ハマボウフウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -88061,7 +88106,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20250610",
    "since": ""
@@ -88076,7 +88121,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "20250610",
    "since": ""
@@ -88706,7 +88751,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "20250610",
    "since": ""
@@ -90266,7 +90311,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -90281,7 +90326,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -90296,7 +90341,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -91421,7 +91466,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -91976,7 +92021,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -91991,7 +92036,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -92336,7 +92381,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -92696,7 +92741,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -92711,7 +92756,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -93356,7 +93401,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -93371,7 +93416,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -93386,7 +93431,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．６２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -94331,7 +94376,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -94346,7 +94391,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -94361,7 +94406,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -94376,7 +94421,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "20251210",
    "since": ""
@@ -94391,7 +94436,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "20251210",
    "since": ""
@@ -94406,7 +94451,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -95486,7 +95531,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "20250515",
    "since": ""
@@ -96641,7 +96686,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -96656,7 +96701,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -96836,7 +96881,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -97091,7 +97136,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -97436,7 +97481,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -97856,7 +97901,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２％１ｇ",
    "upd": "",
    "since": ""
@@ -97871,7 +97916,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -97886,7 +97931,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -97901,7 +97946,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -97916,7 +97961,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -98891,7 +98936,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６０ｍｇ１錠",
    "upd": "20260807",
    "since": ""
@@ -98906,7 +98951,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -99986,7 +100031,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -100001,7 +100046,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -100016,7 +100061,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -100031,7 +100076,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -100046,7 +100091,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -101951,7 +101996,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -101966,7 +102011,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -102401,7 +102446,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．３７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -102416,7 +102461,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -102593,10 +102638,10 @@
    "generic": "プラミペキソール塩酸塩水和物",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -102776,7 +102821,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１１２．５ｍｇ１カプセル",
    "upd": "20260709",
    "since": ""
@@ -103211,7 +103256,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -103226,7 +103271,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -103616,7 +103661,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "20250909",
    "since": ""
@@ -103631,7 +103676,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "20250909",
    "since": ""
@@ -103646,7 +103691,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "20250909",
    "since": ""
@@ -104006,7 +104051,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -104021,7 +104066,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -104309,6 +104354,21 @@
    "new": false,
    "spec": "１５０ｍｇ１錠",
    "upd": "",
+   "since": ""
+  },
+  "1190017F3277": {
+   "yj": "1190017F3277",
+   "name": "プレガバリンＯＤ錠１５０ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "プレガバリン",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１５０ｍｇ１錠",
+   "upd": "20261218",
    "since": ""
   },
   "1190017F4044": {
@@ -104981,7 +105041,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -104996,7 +105056,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -105011,7 +105071,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -105026,7 +105086,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -105041,7 +105101,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -105056,7 +105116,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５０ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -105461,7 +105521,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -106736,7 +106796,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２％１ｇ",
    "upd": "",
    "since": ""
@@ -106751,7 +106811,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -106766,7 +106826,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -106781,7 +106841,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -107786,7 +107846,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -107906,7 +107966,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "",
    "since": ""
@@ -107936,7 +107996,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -107951,7 +108011,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -108371,7 +108431,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -108386,7 +108446,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -108776,7 +108836,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１錠",
    "upd": "",
    "since": ""
@@ -108836,7 +108896,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -108851,7 +108911,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "20250801",
    "since": ""
@@ -108866,7 +108926,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -109631,7 +109691,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -110186,7 +110246,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０μｇ１錠",
    "upd": "",
    "since": ""
@@ -110546,7 +110606,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -110561,7 +110621,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -110696,7 +110756,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０μｇ１錠",
    "upd": "",
    "since": ""
@@ -111323,10 +111383,10 @@
    "generic": "ボウイ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -111473,10 +111533,10 @@
    "generic": "ボウフウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -111548,10 +111608,10 @@
    "generic": "ボウフウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -111659,6 +111719,21 @@
    "new": false,
    "spec": "０．３ｍｇ１錠",
    "upd": "",
+   "since": ""
+  },
+  "3969004F4160": {
+   "yj": "3969004F4160",
+   "name": "ボグリボースＯＤ錠０．３ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "ボグリボース",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "０．３ｍｇ１錠",
+   "upd": "20261218",
    "since": ""
   },
   "3969004F1020": {
@@ -111881,7 +111956,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -112901,7 +112976,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -113501,7 +113576,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -113693,10 +113768,10 @@
    "generic": "ボレイ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -114281,7 +114356,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -114746,7 +114821,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -114761,7 +114836,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -114776,7 +114851,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -115436,7 +115511,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -115541,7 +115616,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１ｇ",
    "upd": "20250707",
    "since": ""
@@ -115736,7 +115811,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -115751,7 +115826,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -116246,7 +116321,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -116261,7 +116336,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -117041,7 +117116,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -117161,7 +117236,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -118136,7 +118211,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -118316,7 +118391,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -118331,7 +118406,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -119906,7 +119981,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -119921,7 +119996,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -119936,7 +120011,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -119981,7 +120056,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -119996,7 +120071,7 @@
    "vol": "D．薬価削除予定",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２％１ｇ",
    "upd": "",
    "since": ""
@@ -120656,7 +120731,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -120671,7 +120746,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -120773,10 +120848,10 @@
    "generic": "メロキシカム",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -121406,7 +121481,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -121421,7 +121496,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -121733,10 +121808,10 @@
    "generic": "モッカ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -121778,10 +121853,10 @@
    "generic": "モッコウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -122876,7 +122951,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -123338,10 +123413,10 @@
    "generic": "ヤクチ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -123848,10 +123923,10 @@
    "generic": "ヨクイニン",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -125051,7 +125126,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -125066,7 +125141,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -125771,7 +125846,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "20260807",
    "since": ""
@@ -126281,7 +126356,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -126551,7 +126626,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -126566,7 +126641,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -126581,7 +126656,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -126596,7 +126671,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -126866,7 +126941,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -126989,6 +127064,21 @@
    "new": false,
    "spec": "３０ｍｇ１錠",
    "upd": "",
+   "since": ""
+  },
+  "2329023F2167": {
+   "yj": "2329023F2167",
+   "name": "ランソプラゾールＯＤ錠３０ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "ランソプラゾール",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "３０ｍｇ１錠",
+   "upd": "20261218",
    "since": ""
   },
   "2329023F1020": {
@@ -128351,7 +128441,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "",
    "since": ""
@@ -128366,7 +128456,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128381,7 +128471,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128396,7 +128486,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128411,7 +128501,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128426,7 +128516,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128441,7 +128531,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128711,7 +128801,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128726,7 +128816,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１７．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -128741,7 +128831,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１錠",
    "upd": "20250916",
    "since": ""
@@ -129296,7 +129386,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -129941,7 +130031,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５μｇ１錠",
    "upd": "20260121",
    "since": ""
@@ -130418,10 +130508,10 @@
    "generic": "リョウキョウ",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -131246,7 +131336,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -131261,7 +131351,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -131471,7 +131561,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -131486,7 +131576,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -131711,7 +131801,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -132221,7 +132311,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -132251,7 +132341,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１包",
    "upd": "",
    "since": ""
@@ -132266,7 +132356,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１包",
    "upd": "",
    "since": ""
@@ -132281,7 +132371,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０％１ｇ",
    "upd": "",
    "since": ""
@@ -133001,7 +133091,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -133016,7 +133106,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -133031,7 +133121,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．０５％１ｍＬ",
    "upd": "",
    "since": ""
@@ -133976,7 +134066,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠（レボフロキサシンとして）",
    "upd": "",
    "since": ""
@@ -133991,7 +134081,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１錠（レボフロキサシンとして）",
    "upd": "",
    "since": ""
@@ -134513,10 +134603,10 @@
    "generic": "レンニク",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
    "upd": "",
    "since": ""
@@ -134801,7 +134891,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１カプセル",
    "upd": "20250909",
    "since": ""
@@ -134951,7 +135041,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％１ｇ",
    "upd": "20250801",
    "since": ""
@@ -134966,7 +135056,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -135776,7 +135866,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -135791,7 +135881,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -135806,7 +135896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -137036,7 +137126,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -137756,7 +137846,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "20260807",
    "since": ""
@@ -137771,7 +137861,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８ｍｇ１錠",
    "upd": "20250909",
    "since": ""
@@ -137936,7 +138026,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -137951,7 +138041,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -138011,7 +138101,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１カプセル",
    "upd": "",
    "since": ""
@@ -138191,7 +138281,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -138206,7 +138296,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -138431,7 +138521,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -138446,7 +138536,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -139271,7 +139361,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -139286,7 +139376,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -144671,7 +144761,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -145241,7 +145331,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％１ｇ",
    "upd": "",
    "since": ""
@@ -145256,7 +145346,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -145271,7 +145361,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -146531,7 +146621,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１包",
    "upd": "",
    "since": ""
@@ -146546,7 +146636,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１包",
    "upd": "",
    "since": ""
@@ -148523,10 +148613,10 @@
    "generic": "八味丸",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "１０丸",
    "upd": "",
    "since": ""
@@ -153566,7 +153656,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１２％１ｍＬ",
    "upd": "20250610",
    "since": ""
@@ -156041,7 +156131,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．３％１ｍＬ",
    "upd": "",
    "since": ""
@@ -156581,7 +156671,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１％１ｍＬ",
    "upd": "20260909",
    "since": ""
@@ -159596,7 +159686,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６．０４８ｍｇ８ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -162938,10 +163028,10 @@
    "generic": "チオトロピウム臭化物水和物",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "B．出荷量減少",
+   "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "７５μｇ１キット",
    "upd": "",
    "since": ""
@@ -162953,10 +163043,10 @@
    "generic": "チオトロピウム臭化物水和物・オロダテロール塩酸塩",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
+   "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "２８吸入１キット",
    "upd": "",
    "since": ""
@@ -163781,7 +163871,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ１枚",
    "upd": "",
    "since": ""
@@ -163811,7 +163901,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１枚",
    "upd": "",
    "since": ""
@@ -164711,7 +164801,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "",
    "since": ""
@@ -166181,7 +166271,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２５％１ｍＬ",
    "upd": "",
    "since": ""
@@ -166706,7 +166796,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３％１ｇ",
    "upd": "",
    "since": ""
@@ -170561,7 +170651,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２．０４ｍｇ４ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -170576,7 +170666,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４．０８ｍｇ８ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -171461,7 +171551,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８．５ｍｇ８．５ｇ１瓶",
    "upd": "",
    "since": ""
@@ -171521,7 +171611,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５％１ｍＬ",
    "upd": "",
    "since": ""
@@ -176891,7 +176981,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４．５ｍｇ１枚",
    "upd": "",
    "since": ""
@@ -176906,7 +176996,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "９ｍｇ１枚",
    "upd": "",
    "since": ""
@@ -176921,7 +177011,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１３．５ｍｇ１枚",
    "upd": "",
    "since": ""
@@ -176936,7 +177026,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１８ｍｇ１枚",
    "upd": "",
    "since": ""
@@ -180356,7 +180446,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１枚",
    "upd": "",
    "since": ""
@@ -183536,7 +183626,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -183626,7 +183716,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１瓶",
    "upd": "20251224",
    "since": ""
@@ -185141,7 +185231,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１管",
    "upd": "",
    "since": ""
@@ -185156,7 +185246,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１管",
    "upd": "",
    "since": ""
@@ -186116,7 +186206,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -186386,7 +186476,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５μｇ１ｍＬ１管",
    "upd": "",
    "since": ""
@@ -186401,7 +186491,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０μｇ２ｍＬ１管",
    "upd": "20260210",
    "since": ""
@@ -186416,7 +186506,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５μｇ１ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -186431,7 +186521,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０μｇ２ｍＬ１筒",
    "upd": "20260413",
    "since": ""
@@ -187601,7 +187691,7 @@
    "vol": "A．出荷量通常",
    "reason": "１．需要増",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "６１．２４％５０ｍＬ１筒",
    "upd": "20261217",
    "since": "20261217"
@@ -187676,7 +187766,7 @@
    "vol": "A．出荷量通常",
    "reason": "１．需要増",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "７５．５２％５０ｍＬ１筒",
    "upd": "20261217",
    "since": "20261217"
@@ -187706,7 +187796,7 @@
    "vol": "A．出荷量通常",
    "reason": "１．需要増",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "７５．５２％６５ｍＬ１筒",
    "upd": "20261217",
    "since": "20261217"
@@ -188963,10 +189053,10 @@
    "generic": "イダルシズマブ（遺伝子組換え）",
    "ship": "normal",
    "ship_raw": "①通常出荷",
-   "vol": "Aプラス．出荷量増加",
+   "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": false,
+   "new": true,
    "spec": "２．５ｇ５０ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -189131,7 +189221,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -194021,7 +194111,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -194036,7 +194126,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ１瓶",
    "upd": "20260807",
    "since": ""
@@ -194066,7 +194156,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -194081,7 +194171,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４０ｍｇ２ｍＬ１筒",
    "upd": "20260909",
    "since": ""
@@ -195191,7 +195281,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -195206,7 +195296,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -196001,7 +196091,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１瓶",
    "upd": "20251210",
    "since": ""
@@ -196016,7 +196106,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１瓶",
    "upd": "20251210",
    "since": ""
@@ -196451,7 +196541,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１ｍＬ１管",
    "upd": "",
    "since": ""
@@ -196466,7 +196556,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ３ｍＬ１管",
    "upd": "",
    "since": ""
@@ -196481,7 +196571,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ３ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -196496,7 +196586,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -196991,7 +197081,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３００ｍｇ１管",
    "upd": "",
    "since": ""
@@ -197006,7 +197096,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "６００ｍｇ１管",
    "upd": "",
    "since": ""
@@ -199256,7 +199346,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％２ｍＬ１管",
    "upd": "",
    "since": ""
@@ -199481,7 +199571,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -199511,7 +199601,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -200951,7 +201041,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "（５００ｍｇ）１瓶",
    "upd": "20251210",
    "since": ""
@@ -200966,7 +201056,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "（１ｇ）１瓶",
    "upd": "20261104",
    "since": ""
@@ -201296,7 +201386,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -202961,7 +203051,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３５０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -203186,7 +203276,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５，０００低分子ヘパリン国際単位１瓶",
    "upd": "",
    "since": ""
@@ -204716,7 +204806,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍｇ１瓶",
    "upd": "20250930",
    "since": ""
@@ -206906,7 +206996,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１管",
    "upd": "",
    "since": ""
@@ -207551,7 +207641,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -207566,7 +207656,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１瓶",
    "upd": "20251210",
    "since": ""
@@ -207731,7 +207821,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "８．その他の理由",
    "outlook": "ア. あり 2027年4月",
-   "new": true,
+   "new": false,
    "spec": "１５０ｍｇ１瓶",
    "upd": "20261217",
    "since": "20261217"
@@ -207806,7 +207896,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ２ｍＬ１管",
    "upd": "",
    "since": ""
@@ -207821,7 +207911,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -207836,7 +207926,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ２５ｍＬ１管",
    "upd": "",
    "since": ""
@@ -207896,7 +207986,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -207911,7 +208001,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１２ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -207926,7 +208016,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４８ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -209111,7 +209201,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１５ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -209126,7 +209216,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -209741,7 +209831,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｇ１瓶",
    "upd": "",
    "since": ""
@@ -210426,15 +210516,15 @@
    "name": "ＨＭＧ注射用７５単位「Ｆ」",
    "maker": "富士製薬工業",
    "generic": "ヒト下垂体性性腺刺激ホルモン",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
+   "ship": "limited",
+   "ship_raw": "③限定出荷（他社品の影響）",
    "vol": "A．出荷量通常",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "reason": "１．需要増",
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "７５単位１管（溶解液付）",
-   "upd": "",
-   "since": ""
+   "upd": "20261218",
+   "since": "20261218"
   },
   "2413400D4123": {
    "yj": "2413400D4123",
@@ -213761,7 +213851,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．１％５０ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -213776,7 +213866,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２％５０ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -213791,7 +213881,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２％１００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -214166,7 +214256,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５ｍｇ５ｍＬ１管",
    "upd": "",
    "since": ""
@@ -216071,7 +216161,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０，０００単位０．８ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -216086,7 +216176,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０，０００単位２０ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -216101,7 +216191,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０，０００単位５０ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -216131,7 +216221,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０，０００単位０．４ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -216956,7 +217046,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ４ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -216971,7 +217061,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ２０ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -216986,7 +217076,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "８００ｍｇ３２ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -217001,7 +217091,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -217016,7 +217106,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -218726,7 +218816,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "３ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -219446,7 +219536,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -219461,7 +219551,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７５ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -219611,7 +219701,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１瓶",
    "upd": "20260107",
    "since": ""
@@ -221111,7 +221201,7 @@
    "vol": "B．出荷量減少",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１瓶",
    "upd": "20260807",
    "since": ""
@@ -222831,30 +222921,30 @@
    "name": "エピリド配合注歯科用カートリッジ１．８ｍＬ",
    "maker": "ニプロ",
    "generic": "リドカイン塩酸塩・アドレナリン",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
-   "vol": "Aプラス．出荷量増加",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１．８ｍＬ１管",
-   "upd": "20251028",
-   "since": "20251028"
+   "upd": "20261218",
+   "since": ""
   },
   "2710806U3024": {
    "yj": "2710806U3024",
    "name": "エピリド配合注歯科用カートリッジ１．０ｍＬ",
    "maker": "ニプロ",
    "generic": "リドカイン塩酸塩・アドレナリン",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
-   "vol": "Aプラス．出荷量増加",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１ｍＬ１管",
-   "upd": "20251028",
-   "since": "20251028"
+   "upd": "20261218",
+   "since": ""
   },
   "2710806U1030": {
    "yj": "2710806U1030",
@@ -224396,7 +224486,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１瓶",
    "upd": "",
    "since": ""
@@ -231981,30 +232071,30 @@
    "name": "フォリルモンＰ注７５",
    "maker": "富士製薬工業",
    "generic": "精製下垂体性性腺刺激ホルモン",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
+   "ship": "limited",
+   "ship_raw": "③限定出荷（他社品の影響）",
    "vol": "A．出荷量通常",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "reason": "１．需要増",
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "７５単位１管（溶解液付）",
-   "upd": "",
-   "since": ""
+   "upd": "20261218",
+   "since": "20261218"
   },
   "2413403D1020": {
    "yj": "2413403D1020",
    "name": "フォリルモンＰ注１５０",
    "maker": "富士製薬工業",
    "generic": "精製下垂体性性腺刺激ホルモン",
-   "ship": "normal",
-   "ship_raw": "①通常出荷",
-   "vol": "A．出荷量通常",
-   "reason": "７．－",
-   "outlook": "エ. －",
-   "new": false,
+   "ship": "limited",
+   "ship_raw": "③限定出荷（他社品の影響）",
+   "vol": "Aプラス．出荷量増加",
+   "reason": "１．需要増",
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "１５０単位１管（溶解液付）",
-   "upd": "",
-   "since": ""
+   "upd": "20261218",
+   "since": "20261218"
   },
   "6342408X5020": {
    "yj": "6342408X5020",

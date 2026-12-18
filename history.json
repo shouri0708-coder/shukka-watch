@@ -10107,5 +10107,82 @@
   "to": "limited",
   "reason": "８．その他の理由",
   "outlook": "ア. あり 2027年4月"
+ },
+ {
+  "date": "20261218",
+  "type": "new",
+  "yj": "3999004M3080",
+  "name": "シクロスポリンカプセル１０ｍｇ「ＢＭＤ」",
+  "maker": "ビオメディクス",
+  "from": "normal",
+  "to": "limited",
+  "reason": "４．品質トラブル（製造委託を含む）",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261218",
+  "type": "new",
+  "yj": "2312001X1260",
+  "name": "タンニン酸アルブミン「ＶＴＲＳ」原末",
+  "maker": "ヴィアトリス・ヘルスケア",
+  "from": "normal",
+  "to": "stop",
+  "reason": "８．その他の理由",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261218",
+  "type": "new",
+  "yj": "2413400D3143",
+  "name": "ＨＭＧ注射用７５単位「Ｆ」",
+  "maker": "富士製薬工業",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261218",
+  "type": "resolved",
+  "yj": "2710806U1056",
+  "name": "エピリド配合注歯科用カートリッジ１．８ｍＬ",
+  "maker": "ニプロ",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261218",
+  "type": "resolved",
+  "yj": "2710806U3024",
+  "name": "エピリド配合注歯科用カートリッジ１．０ｍＬ",
+  "maker": "ニプロ",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261218",
+  "type": "new",
+  "yj": "2413403A1040",
+  "name": "フォリルモンＰ注７５",
+  "maker": "富士製薬工業",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261218",
+  "type": "new",
+  "yj": "2413403D1020",
+  "name": "フォリルモンＰ注１５０",
+  "maker": "富士製薬工業",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
  }
 ]
