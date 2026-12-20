@@ -2,7 +2,7 @@
   東和 Excel 270KB (2026年12月17日更新)
 東和薬品: 1673件（更新履歴シート）
 日医工: 8件
-日本ジェネリック: 33件
+日本ジェネリック: ERROR ConnectTimeout: HTTPSConnectionPool(host='medical.nihon-generic.co.jp', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='medical.nihon-generic.co.jp', port=443) at 0x7f2698d16840>, 'Connection to medical.nihon-generic.co.jp timed out. (connect timeout=30)'))
 第一三共エスファ: 280件
 EAファーマ: 8件
 塩野義製薬: 16件
@@ -14,7 +14,7 @@ EAファーマ: 8件
 皇漢堂製薬: 8件
 全星薬品工業: 28件
 三和化学研究所: 52件
-日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x7f5a4bad7e60>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
+日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x7f26986cfe30>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
 参天製薬: 50件
   gate click: はい
 キョーリンリメディオ: 3件
