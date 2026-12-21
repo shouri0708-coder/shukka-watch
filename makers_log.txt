@@ -2,19 +2,19 @@
   東和 Excel 270KB (2026年12月17日更新)
 東和薬品: 1673件（更新履歴シート）
 日医工: 8件
-日本ジェネリック: ERROR ConnectTimeout: HTTPSConnectionPool(host='medical.nihon-generic.co.jp', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='medical.nihon-generic.co.jp', port=443) at 0x7f2698d16840>, 'Connection to medical.nihon-generic.co.jp timed out. (connect timeout=30)'))
+日本ジェネリック: ERROR ConnectTimeout: HTTPSConnectionPool(host='medical.nihon-generic.co.jp', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='medical.nihon-generic.co.jp', port=443) at 0x7f1e2cf58320>, 'Connection to medical.nihon-generic.co.jp timed out. (connect timeout=30)'))
 第一三共エスファ: 280件
 EAファーマ: 8件
 塩野義製薬: 16件
 興和: 8件
 丸石製薬: 10件
-辰巳化学: 293件
+辰巳化学: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.tatsumi-kagaku.com', port=443): Max retries exceeded with url: /public/info_medical/information.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tatsumi-kagaku.com', port=443) at 0x7f1e2ce29a30>, 'Connection to www.tatsumi-kagaku.com timed out. (connect timeout=30)'))
 岩城製薬: 233件
 東洋製薬化成: 46件
 皇漢堂製薬: 8件
 全星薬品工業: 28件
 三和化学研究所: 52件
-日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x7f26986cfe30>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
+日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x7f1e295e46e0>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
 参天製薬: 50件
   gate click: はい
 キョーリンリメディオ: 3件
