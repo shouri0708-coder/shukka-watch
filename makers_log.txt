@@ -14,10 +14,10 @@ EAファーマ: 8件
 皇漢堂製薬: 8件
 全星薬品工業: 28件
 三和化学研究所: 52件
-日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x7f0e45d40530>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
+日本臓器製薬: ERROR ConnectTimeout: HTTPSConnectionPool(host='www.nippon-zoki.co.jp', port=443): Max retries exceeded with url: /medical/news/discontinued/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nippon-zoki.co.jp', port=443) at 0x7f702a2d53d0>, 'Connection to www.nippon-zoki.co.jp timed out. (connect timeout=30)'))
 参天製薬: 50件
   gate click: はい
-キョーリンリメディオ: 3件
+キョーリンリメディオ: 4件
   gate click: はい
 高田製薬: 92件
 共和薬品工業: 0件
@@ -31,4 +31,4 @@ EAファーマ: 8件
   gate click: 医療関係者です
 大正製薬: 47件
 持田製薬: 109件
-新規 1件 / 出力 518件
+新規 2件 / 出力 520件

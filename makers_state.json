@@ -28558,5 +28558,21 @@
 "date": "20261222",
 "src": "https://med.sawai.co.jp/con_list.php",
 "first_seen": "20261222"
+},
+"https://www.med.kyorin-rmd.com/news/pdf/2026/261223genteishukkakaijyo_tsujyoshukkasaikai.pdf": {
+"maker": "キョーリンリメディオ",
+"title": "【限定出荷解除（通常出荷再開）のご案内】ラベプラゾールNa錠10mg「杏林」、メキシレチン塩酸塩錠50mg/100mg「杏林」",
+"url": "https://www.med.kyorin-rmd.com/news/pdf/2026/261223genteishukkakaijyo_tsujyoshukkasaikai.pdf",
+"date": "20261223",
+"src": "https://www.med.kyorin-rmd.com/news/",
+"first_seen": "20261223"
+},
+"https://www.med.kyorin-rmd.com/news/pdf/2026/20261223kyokyujyokyo_list.xlsx": {
+"maker": "キョーリンリメディオ",
+"title": "「供給状況一覧」を更新しました",
+"url": "https://www.med.kyorin-rmd.com/news/pdf/2026/20261223kyokyujyokyo_list.xlsx",
+"date": "20261223",
+"src": "https://www.med.kyorin-rmd.com/news/",
+"first_seen": "20261223"
 }
 }
