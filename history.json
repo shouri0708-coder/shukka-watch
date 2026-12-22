@@ -10305,5 +10305,16 @@
   "to": "limited",
   "reason": "１．需要増",
   "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261222",
+  "type": "resolved",
+  "yj": "1129008F1039",
+  "name": "セディール錠５ｍｇ",
+  "maker": "住友ファーマ",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
  }
 ]
