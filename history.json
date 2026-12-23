@@ -10316,5 +10316,148 @@
   "to": "normal",
   "reason": "７．－",
   "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "1149031F1022",
+  "name": "モーバー錠１００ｍｇ",
+  "maker": "田辺ファーマ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "worse",
+  "yj": "3999004M3080",
+  "name": "シクロスポリンカプセル１０ｍｇ「ＢＭＤ」",
+  "maker": "ビオメディクス",
+  "from": "limited",
+  "to": "stop",
+  "reason": "４．品質トラブル（製造委託を含む）",
+  "outlook": "ア. あり 2027年6月見込"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "2149023F1030",
+  "name": "バソメット錠０．２５ｍｇ",
+  "maker": "田辺ファーマ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "2149023F3033",
+  "name": "バソメット錠１ｍｇ",
+  "maker": "田辺ファーマ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "2149042F3117",
+  "name": "テルミサルタン錠８０ｍｇ「オーハラ」",
+  "maker": "大原薬品工業",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. － 2026/11/30"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "1190015M1088",
+  "name": "ナルフラフィン塩酸塩カプセル２．５μｇ「ケミファ」",
+  "maker": "日本薬品工業",
+  "from": "normal",
+  "to": "limited",
+  "reason": "１．需要増",
+  "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "1179020C1299",
+  "name": "ハロペリドール細粒１％「ヨシトミ」",
+  "maker": "田辺ファーマ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. － 2026年12月在庫消尽見込み"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "2135001F1128",
+  "name": "バイカロン錠２５ｍｇ",
+  "maker": "田辺ファーマ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "resolved",
+  "yj": "2344004X1070",
+  "name": "炭酸水素ナトリウム「ケンエー」",
+  "maker": "健栄製薬",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "resolved",
+  "yj": "2649734S2097",
+  "name": "ジクロフェナクＮａテープ３０ｍｇ「ラクール」",
+  "maker": "三友薬品",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "2646725N1150",
+  "name": "マイザークリーム０．０５％",
+  "maker": "田辺ファーマ",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "2325401D1116",
+  "name": "ファモチジン注射用２０ｍｇ「オーハラ」",
+  "maker": "大原薬品工業",
+  "from": "normal",
+  "to": "stop",
+  "reason": "６．薬価削除",
+  "outlook": "エ. － 2026/12/22"
+ },
+ {
+  "date": "20261223",
+  "type": "new",
+  "yj": "7290401A1034",
+  "name": "スクラッチダニアレルゲンエキス「トリイ」１００，０００ＪＡＵ／ｍＬ",
+  "maker": "鳥居薬品",
+  "from": "normal",
+  "to": "stop",
+  "reason": "８．その他の理由",
+  "outlook": "ア. あり 2027/01/12"
  }
 ]
