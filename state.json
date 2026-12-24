@@ -1,5 +1,5 @@
 {
- "asof": "20261223",
+ "asof": "20261224",
  "items": {
   "4419002B1033": {
    "yj": "4419002B1033",
@@ -1031,7 +1031,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "20261223",
    "since": "20261223"
@@ -2264,6 +2264,21 @@
    "new": false,
    "spec": "１錠",
    "upd": "",
+   "since": ""
+  },
+  "2149121F2117": {
+   "yj": "2149121F2117",
+   "name": "ジルムロ配合錠ＨＤ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "アジルサルタン・アムロジピンベシル酸塩",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１錠",
+   "upd": "20261224",
    "since": ""
   },
   "2149121F1102": {
@@ -50861,7 +50876,7 @@
    "vol": "C．出荷停止",
    "reason": "４．品質トラブル（製造委託を含む）",
    "outlook": "ア. あり 2027年6月見込",
-   "new": true,
+   "new": false,
    "spec": "１０ｍｇ１カプセル",
    "upd": "20261223",
    "since": "20261218"
@@ -60061,6 +60076,21 @@
    "upd": "",
    "since": ""
   },
+  "6132015C1154": {
+   "yj": "6132015C1154",
+   "name": "セフジトレン　ピボキシル細粒小児用１０％「トーワ」",
+   "maker": "東和薬品",
+   "generic": "セフジトレン　ピボキシル",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１００ｍｇ１ｇ",
+   "upd": "20261224",
+   "since": ""
+  },
   "6132015F1061": {
    "yj": "6132015F1061",
    "name": "セフジトレンピボキシル錠１００ｍｇ「トーワ」",
@@ -60074,6 +60104,21 @@
    "new": false,
    "spec": "１００ｍｇ１錠",
    "upd": "",
+   "since": ""
+  },
+  "6132015F1126": {
+   "yj": "6132015F1126",
+   "name": "セフジトレン　ピボキシル錠１００ｍｇ「トーワ」",
+   "maker": "東和薬品",
+   "generic": "セフジトレン　ピボキシル",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１００ｍｇ１錠",
+   "upd": "20261224",
    "since": ""
   },
   "6132015C1090": {
@@ -73931,7 +73976,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．２５ｍｇ１錠",
    "upd": "20261223",
    "since": "20261223"
@@ -73961,7 +74006,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１ｍｇ１錠",
    "upd": "20261223",
    "since": "20261223"
@@ -74636,7 +74681,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. － 2026/11/30",
-   "new": true,
+   "new": false,
    "spec": "８０ｍｇ１錠",
    "upd": "20261223",
    "since": "20261223"
@@ -76694,6 +76739,21 @@
    "new": false,
    "spec": "４ｍｇ１錠",
    "upd": "",
+   "since": ""
+  },
+  "2149026F4297": {
+   "yj": "2149026F4297",
+   "name": "ドキサゾシン錠４ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "ドキサゾシンメシル酸塩",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "４ｍｇ１錠",
+   "upd": "20261224",
    "since": ""
   },
   "2149026F1123": {
@@ -83996,7 +84056,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "１．需要増",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "２．５μｇ１カプセル",
    "upd": "20261223",
    "since": "20261223"
@@ -84011,7 +84071,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "１．需要増",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "２．５μｇ１錠",
    "upd": "20261126",
    "since": "20261126"
@@ -91151,7 +91211,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. － 2026年12月在庫消尽見込み",
-   "new": true,
+   "new": false,
    "spec": "１％１ｇ",
    "upd": "20261223",
    "since": "20261223"
@@ -104401,6 +104461,21 @@
    "upd": "",
    "since": ""
   },
+  "1190017F2270": {
+   "yj": "1190017F2270",
+   "name": "プレガバリンＯＤ錠７５ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "プレガバリン",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "７５ｍｇ１錠",
+   "upd": "20261224",
+   "since": ""
+  },
   "1190017F3170": {
    "yj": "1190017F3170",
    "name": "プレガバリンＯＤ錠１５０ｍｇ「武田テバ」",
@@ -111766,6 +111841,21 @@
    "upd": "",
    "since": ""
   },
+  "3969004F3163": {
+   "yj": "3969004F3163",
+   "name": "ボグリボースＯＤ錠０．２ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "ボグリボース",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "０．２ｍｇ１錠",
+   "upd": "20261224",
+   "since": ""
+  },
   "3969004F4143": {
    "yj": "3969004F4143",
    "name": "ボグリボースＯＤ錠０．３ｍｇ「武田テバ」",
@@ -116931,15 +117021,15 @@
    "name": "メキシレチン塩酸塩錠５０ｍｇ「杏林」",
    "maker": "キョーリンリメディオ",
    "generic": "メキシレチン塩酸塩",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
-   "vol": "Aプラス．出荷量増加",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "５０ｍｇ１錠",
-   "upd": "20250911",
-   "since": "20250911"
+   "upd": "20261224",
+   "since": ""
   },
   "2129003F1057": {
    "yj": "2129003F1057",
@@ -116961,15 +117051,15 @@
    "name": "メキシレチン塩酸塩錠１００ｍｇ「杏林」",
    "maker": "キョーリンリメディオ",
    "generic": "メキシレチン塩酸塩",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
-   "vol": "Aプラス．出荷量増加",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１００ｍｇ１錠",
-   "upd": "20250911",
-   "since": "20250911"
+   "upd": "20261224",
+   "since": ""
   },
   "2129003F2053": {
    "yj": "2129003F2053",
@@ -119156,7 +119246,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５ｍｇ１錠",
    "upd": "20261223",
    "since": "20261223"
@@ -125646,15 +125736,15 @@
    "name": "ラベプラゾールＮａ錠１０ｍｇ「杏林」",
    "maker": "キョーリンリメディオ",
    "generic": "ラベプラゾールナトリウム",
-   "ship": "limited",
-   "ship_raw": "③限定出荷（他社品の影響）",
-   "vol": "Aプラス．出荷量増加",
-   "reason": "１．需要増",
-   "outlook": "ウ. 未定",
-   "new": false,
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "B．出荷量減少",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
    "spec": "１０ｍｇ１錠",
-   "upd": "20260424",
-   "since": "20260424"
+   "upd": "20261224",
+   "since": ""
   },
   "2329028F2089": {
    "yj": "2329028F2089",
@@ -127109,6 +127199,21 @@
    "new": false,
    "spec": "１５ｍｇ１錠",
    "upd": "20250715",
+   "since": ""
+  },
+  "2329023F1160": {
+   "yj": "2329023F1160",
+   "name": "ランソプラゾールＯＤ錠１５ｍｇ「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "ランソプラゾール",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "１５ｍｇ１錠",
+   "upd": "20261224",
    "since": ""
   },
   "2329023F2140": {
@@ -146921,7 +147026,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -146936,7 +147041,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍｇ１錠",
    "upd": "",
    "since": ""
@@ -147116,7 +147221,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｇ",
    "upd": "20261223",
    "since": ""
@@ -148341,14 +148446,14 @@
    "name": "乳糖水和物「ホエイ」",
    "maker": "ヴィアトリス・ヘルスケア",
    "generic": "乳糖水和物",
-   "ship": "stop",
-   "ship_raw": "⑤供給停止",
-   "vol": "C．出荷停止",
+   "ship": "limited",
+   "ship_raw": "②限定出荷（自社の事情）",
+   "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
    "outlook": "ウ. 未定",
-   "new": false,
+   "new": true,
    "spec": "１０ｇ",
-   "upd": "20261215",
+   "upd": "20261224",
    "since": "20260702"
   },
   "7111001X1345": {
@@ -153156,14 +153261,14 @@
    "name": "イソフルラン吸入麻酔液「ＶＴＲＳ」",
    "maker": "ヴィアトリス・ヘルスケア",
    "generic": "イソフルラン",
-   "ship": "stop",
-   "ship_raw": "⑤供給停止",
-   "vol": "C．出荷停止",
+   "ship": "limited",
+   "ship_raw": "②限定出荷（自社の事情）",
+   "vol": "B．出荷量減少",
    "reason": "３．製造トラブル（製造委託を含む）",
-   "outlook": "ア. あり 2026年12月通常出荷再開に向け対応中",
-   "new": false,
+   "outlook": "ウ. 未定",
+   "new": true,
    "spec": "１ｍＬ",
-   "upd": "20261120",
+   "upd": "20261224",
    "since": "20261120"
   },
   "2615701Q1589": {
@@ -161501,7 +161606,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０ｃｍ×１４ｃｍ１枚",
    "upd": "20261223",
    "since": ""
@@ -162266,7 +162371,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．０５％１ｇ",
    "upd": "20261223",
    "since": "20261223"
@@ -171539,6 +171644,21 @@
    "new": false,
    "spec": "０．２％１ｍＬ",
    "upd": "",
+   "since": ""
+  },
+  "2234700G1060": {
+   "yj": "2234700G1060",
+   "name": "ブロムヘキシン塩酸塩吸入液０．２％「ＴＳＰ」",
+   "maker": "Ｔ’ｓファーマ",
+   "generic": "ブロムヘキシン塩酸塩",
+   "ship": "normal",
+   "ship_raw": "①通常出荷",
+   "vol": "A．出荷量通常",
+   "reason": "７．－",
+   "outlook": "エ. －",
+   "new": true,
+   "spec": "０．２％１ｍＬ",
+   "upd": "20261224",
    "since": ""
   },
   "3959701M1035": {
@@ -184091,7 +184211,7 @@
    "vol": "A．出荷量通常",
    "reason": "１．需要増",
    "outlook": "ウ. 未定",
-   "new": true,
+   "new": false,
    "spec": "１００ｍｇ１管",
    "upd": "",
    "since": ""
@@ -196256,7 +196376,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -196271,7 +196391,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -196286,7 +196406,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０％２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -196361,7 +196481,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％５ｍＬ１管",
    "upd": "",
    "since": ""
@@ -196376,7 +196496,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "４％５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -197486,7 +197606,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "０．５％１ｍＬ１管",
    "upd": "",
    "since": ""
@@ -202376,7 +202496,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -211436,7 +211556,7 @@
    "vol": "C．出荷停止",
    "reason": "６．薬価削除",
    "outlook": "エ. － 2026/12/22",
-   "new": true,
+   "new": false,
    "spec": "２０ｍｇ１管",
    "upd": "20261223",
    "since": "20261223"
@@ -212996,7 +213116,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -213011,7 +213131,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％１００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -213026,7 +213146,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -213041,7 +213161,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -213071,7 +213191,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０％２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -213086,7 +213206,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％２５０ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -213101,7 +213221,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -213116,7 +213236,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -213131,7 +213251,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５％２００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -213401,7 +213521,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -214676,7 +214796,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１％１ｍＬ１管",
    "upd": "20260402",
    "since": ""
@@ -219386,7 +219506,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -219401,7 +219521,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -219461,7 +219581,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -223526,7 +223646,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -224186,7 +224306,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１，０００ｍｇ５ｍＬ１筒",
    "upd": "",
    "since": ""
@@ -225236,7 +225356,7 @@
    "vol": "Aプラス．出荷量増加",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０％１ｍＬ１管",
    "upd": "",
    "since": ""
@@ -225551,7 +225671,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "20251204",
    "since": ""
@@ -225596,7 +225716,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -225776,7 +225896,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -225821,7 +225941,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -225836,7 +225956,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -226151,7 +226271,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１０％２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -226166,7 +226286,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１瓶１管１組",
    "upd": "",
    "since": ""
@@ -226646,7 +226766,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -226661,7 +226781,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -226676,7 +226796,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -228116,7 +228236,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -228791,7 +228911,7 @@
    "vol": "C．出荷停止",
    "reason": "８．その他の理由",
    "outlook": "ア. あり 2027/01/12",
-   "new": true,
+   "new": false,
    "spec": "１ｍＬ１瓶",
    "upd": "20261223",
    "since": "20261223"
@@ -229796,7 +229916,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１，０１０ｍＬ１キット",
    "upd": "",
    "since": ""
@@ -229811,7 +229931,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２，０２０ｍＬ１キット",
    "upd": "",
    "since": ""
@@ -230501,7 +230621,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -230681,7 +230801,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -230696,7 +230816,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -230711,7 +230831,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -230726,7 +230846,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -230846,7 +230966,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -231761,7 +231881,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -231776,7 +231896,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍＬ１瓶",
    "upd": "20251111",
    "since": ""
@@ -231791,7 +231911,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -231821,7 +231941,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -231836,7 +231956,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１Ｌ１袋",
    "upd": "",
    "since": ""
@@ -231851,7 +231971,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５０ｍＬ１瓶",
    "upd": "20250924",
    "since": ""
@@ -231866,7 +231986,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -231881,7 +232001,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２５０ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -231911,7 +232031,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２Ｌ１袋",
    "upd": "",
    "since": ""
@@ -232286,7 +232406,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "（１０％）２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -232586,7 +232706,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "７％２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -232601,7 +232721,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１．２６％１Ｌ１袋",
    "upd": "",
    "since": ""
@@ -232841,7 +232961,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２０ｍＬ１管",
    "upd": "",
    "since": ""
@@ -232856,7 +232976,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１００ｍＬ１瓶",
    "upd": "",
    "since": ""
@@ -232901,7 +233021,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１Ｌ１袋",
    "upd": "",
    "since": ""
@@ -233171,7 +233291,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "５００ｍＬ１袋",
    "upd": "",
    "since": ""
@@ -233186,7 +233306,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "１Ｌ１袋",
    "upd": "",
    "since": ""
@@ -233201,7 +233321,7 @@
    "vol": "A．出荷量通常",
    "reason": "７．－",
    "outlook": "エ. －",
-   "new": true,
+   "new": false,
    "spec": "２００ｍＬ１袋",
    "upd": "",
    "since": ""
