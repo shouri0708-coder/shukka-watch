@@ -28574,5 +28574,21 @@
 "date": "20261223",
 "src": "https://www.med.kyorin-rmd.com/news/",
 "first_seen": "20261223"
+},
+"https://med.sawai.co.jp/file/pr115_135_1.pdf": {
+"maker": "沢井製薬",
+"title": "全製品の供給状況一覧を更新しました。",
+"url": "https://med.sawai.co.jp/file/pr115_135_1.pdf",
+"date": "20261222",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261222"
+},
+"https://medical.nihon-generic.co.jp/a.php?id=1898": {
+"maker": "日本ジェネリック",
+"title": "セファクロル細粒小児用10%「JG」限定出荷解除のご案内",
+"url": "https://medical.nihon-generic.co.jp/a.php?id=1898",
+"date": "20261224",
+"src": "https://medical.nihon-generic.co.jp/news/",
+"first_seen": "20261224"
 }
 }
