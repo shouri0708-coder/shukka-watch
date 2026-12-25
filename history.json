@@ -10514,5 +10514,38 @@
   "to": "limited",
   "reason": "３．製造トラブル（製造委託を含む）",
   "outlook": "ウ. 未定"
+ },
+ {
+  "date": "20261225",
+  "type": "resolved",
+  "yj": "2149113F1027",
+  "name": "ミコンビ配合錠ＡＰ",
+  "maker": "日本ベーリンガーインゲルハイム",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261225",
+  "type": "resolved",
+  "yj": "2149113F2023",
+  "name": "ミコンビ配合錠ＢＰ",
+  "maker": "日本ベーリンガーインゲルハイム",
+  "from": "limited",
+  "to": "normal",
+  "reason": "７．－",
+  "outlook": "エ. －"
+ },
+ {
+  "date": "20261225",
+  "type": "new",
+  "yj": "1119402A1138",
+  "name": "プロポフォール１％静注２０ｍＬ「ＶＴＲＳ」",
+  "maker": "ヴィアトリス・ヘルスケア",
+  "from": "normal",
+  "to": "stop",
+  "reason": "３．製造トラブル（製造委託を含む）",
+  "outlook": "ア. あり 2027/01/06"
  }
 ]
