@@ -28614,5 +28614,13 @@
 "date": "20261224",
 "src": "https://med.shionogi.co.jp/news/package.html",
 "first_seen": "20261224"
+},
+"https://med.sawai.co.jp/file/pr115_1258_1.pdf": {
+"maker": "沢井製薬",
+"title": "全製品の供給状況一覧を更新しました。",
+"url": "https://med.sawai.co.jp/file/pr115_1258_1.pdf",
+"date": "20261222",
+"src": "https://med.sawai.co.jp/con_list.php",
+"first_seen": "20261222"
 }
 }
